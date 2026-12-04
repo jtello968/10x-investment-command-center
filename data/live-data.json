@@ -1,159 +1,159 @@
 {
-  "generatedAt": "2026-12-03T15:52:28.641226+00:00",
+  "generatedAt": "2026-12-04T21:29:02.275898+00:00",
   "quotes": {
     "RKLB": {
-      "current": 60.21,
-      "changePct": 2.8176,
-      "change": 1.65,
-      "previousClose": 58.56
+      "current": 55.93,
+      "changePct": -6.9849,
+      "change": -4.2,
+      "previousClose": 60.13
     },
     "ASTS": {
-      "current": 30.55,
-      "changePct": 1.394,
-      "change": 0.42,
-      "previousClose": 30.13
+      "current": 27.94,
+      "changePct": -8.0619,
+      "change": -2.45,
+      "previousClose": 30.39
     },
     "IREN": {
-      "current": 16.37,
-      "changePct": 0.6765,
-      "change": 0.11,
-      "previousClose": 16.26
+      "current": 14.48,
+      "changePct": -11.1656,
+      "change": -1.82,
+      "previousClose": 16.3
     },
     "CRSP": {
-      "current": 47.33,
-      "changePct": 0.8308,
-      "change": 0.39,
-      "previousClose": 46.94
+      "current": 46.23,
+      "changePct": -2.2001,
+      "change": -1.04,
+      "previousClose": 47.27
     },
     "CAVA": {
-      "current": 60.72,
-      "changePct": 1.1157,
-      "change": 0.67,
-      "previousClose": 60.05
+      "current": 59.89,
+      "changePct": -3.3565,
+      "change": -2.08,
+      "previousClose": 61.97
     },
     "MELI": {
-      "current": 1485.28,
-      "changePct": -2.5432,
-      "change": -38.76,
-      "previousClose": 1524.04
+      "current": 1479.54,
+      "changePct": -1.1327,
+      "change": -16.95,
+      "previousClose": 1496.49
     },
     "OKLO": {
-      "current": 23.17,
-      "changePct": 2.1605,
-      "change": 0.49,
-      "previousClose": 22.68
+      "current": 19.76,
+      "changePct": -13.0282,
+      "change": -2.96,
+      "previousClose": 22.72
     }
   },
   "news": {
     "RKLB": [
       {
-        "headline": "Parallax Space Emerges from Stealth Following Successful Launches on SpaceX Transporter-17 and Transporter-18",
+        "headline": "Billionaire Paul Tudor Jones\u2019 Firm Cut Its Microsoft Shares 93.9% and Opened New SK hynix and Iridium Positions",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=5a00d02dc270431bebbd5476a3b48f76a20673206bc219307abf2516a5398ee0",
-        "datetime": 1796304600,
-        "summary": "DENVER, December 03, 2026--Parallax Space, The Constellation Company\u2122, a U.S. aerospace technology company building turnkey satellite constellations for the next generation of governments and businesses who need to be in space, today announced its emergence from stealth following its successful launch of four satellites over the last two SpaceX Transporter missions during its first 18 months of operations. The Company progressed from integrating its complex space systems into two satellites aboa"
+        "url": "https://finnhub.io/api/news?id=6bf1ed3e7dfa912bde42a09809dc52d972c4efb87b5863bbb3ecc8f14b46cbb8",
+        "datetime": 1796409421,
+        "summary": "Tudor's latest 13F shows a macro giant dumping nearly all of one Big Tech holding while quietly opening stakes in a memory chip titan and a satellite company. The options rows complicate the story, and the filing hides what Tudor did next."
       },
       {
-        "headline": "Top 3 Growth Stocks To Watch In December 2026",
+        "headline": "Bernstein\u2019s Douglas Harned Says SpaceX Could Double to $268. Today the Stock Is Down 5%, Back Below Its $135 IPO Price",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=94ec5a2488e4e828ef27250624d8c94f9debe60f5699d6422a0010ba992ee341",
-        "datetime": 1796300042,
-        "summary": "Tech giants and the NSA are sounding the alarm on current encryption, which is pushing governments and businesses to upgrade their digital defenses and broader infrastructure. That kind of long term spending backdrop can benefit companies that already have solid finances and the potential to grow earnings. This article breaks down three stocks from a high quality growth shortlist that match that profile and explains what makes each worth a closer look. The three stocks highlighted here offer..."
+        "url": "https://finnhub.io/api/news?id=734f9b0c8709f10848d5fbbf06ba5e7a6285b82ec90647fb962b92ced61c3e81",
+        "datetime": 1796407372,
+        "summary": "A bullish Wall Street call on orbital data centers collides with an AI selloff, a stock sitting below its IPO price, and a possible Tesla merger with a Christmas deadline. Which force wins for SpaceX shareholders?"
       },
       {
-        "headline": "Within 5 Years, Musk Sees SpaceX Launching More AI Each Year Than \u201cthe Cumulative Total on Earth\u201d",
+        "headline": "Barclays\u2019 Mathieu Robilliard Upgraded AST SpaceMobile Monday With a $30 Target. Today the Stock Is Sliding 6% and Dropping Back Below That Target",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=cdae2b068f60ad60693d517ec4a1829173d281729a97584ce7c266b589ef86e8",
-        "datetime": 1796293221,
-        "summary": "Key TakeawaysElon Musk predicted in February that within five years, SpaceX will launch more AI computing each year than \u201cthe cumulative total on Earth,\u201d and he endorsed the call again on X on Dec. 2."
+        "url": "https://finnhub.io/api/news?id=66773bea304b75478af746c1db31d350f6309388350aa6e2a2397d4376d220ba",
+        "datetime": 1796403478,
+        "summary": "Barclays just removed its bearish rating on this satellite stock, yet the new price target is half the old one. Why a bullish-sounding upgrade is landing so badly, and what a rival's rocket has to do with it."
       },
       {
-        "headline": "Rocket Lab Just Gained 24% in a Week: Take Profits, or Buy More?",
+        "headline": "Prediction: Here's Where I Think Rocket Lab Stock Will Trade When 2030 Ends",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=8b8e773f4a3ee3527d6c3c8dd128fdb5570bd3f21639b233f1244a44fe5d105f",
-        "datetime": 1796291435,
-        "summary": "Key TakeawaysRocket Lab shares jumped 24% in a week as space stocks rallied, AST SpaceMobile among them. Deutsche Bank summit notes warned that if SpaceX keeps Starship for itself, rocket launches could run short by 2030."
+        "url": "https://finnhub.io/api/news?id=751c0e77111b52b59e8d5c63f7a370eb1c524ec02f1196930ef52ef6c4569d5a",
+        "datetime": 1796398982,
+        "summary": "Rocket Lab still loses money. My estimate rests on what investors will pay when it doesn't."
       },
       {
-        "headline": "Redwire vs. Rocket Lab: Which Space Infrastructure Is a Better Buy for 2027?",
+        "headline": "Rocket Lab (RKLB) Stock Could Be 34% Undervalued Despite Fresh Launch Deal News",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=e5b1eea37fa7fc6d1e0d157ebee38441380330718164eb1d62bca8885d6cb9ac",
-        "datetime": 1796251802,
-        "summary": "Redwire and Rocket Lab take different routes to orbit, one selling the components that keep satellites running and the other building both rockets and spacecraft."
+        "url": "https://finnhub.io/api/news?id=ce70a1854e5f243bdf4e715c042ab9f7266146206c79244de74c0251fb996814",
+        "datetime": 1796393895,
+        "summary": "Rocket Lab has turned into one of the most eye catching performers in the space sector, with the share price now reflecting a very large gain over the past three years. After such a steep climb, the obvious question for investors is whether the current US$60.13 price still lines up with the cash flows the business can realistically generate. Over the past three years, Rocket Lab has delivered a return of roughly 12x, which puts a lot of expectation into the stock and makes the cash flow..."
       }
     ],
     "ASTS": [
       {
-        "headline": "3 Satellite Stocks to Watch After Nvidia\u2019s Space AI Push",
+        "headline": "SpaceX\u2019s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks \u2014 But RKLB, FLY And ASTS Leave It In The Dust",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=a41f9f3d2e3c95291a8c0bccffa2c1252b39681679649b09946dafc186a8c0b7",
-        "datetime": 1796242346,
-        "summary": "Nvidia\u2019s push into space-focused servers and AI models has pulled the quiet world of satellite communications into the spotlight, just as regulators turn up the heat with subpoenas and fresh scrutiny. That mix of new products and legal risk can reshape expectations quickly, and investors who wait for perfect clarity often miss the early moves. This article walks through 3 stocks exposed to this Nvidia news and explains why each could matter for your portfolio decisions. The three stocks below..."
+        "url": "https://finnhub.io/api/news?id=102ccb8df7f1eb6346159ab59ea4a5db0aebe1f3cb3b45981728b28225279910",
+        "datetime": 1796361800,
+        "summary": "Rocket Lab has 16 Neutron flights booked before its debut. Deutsche Bank sees a launch opportunity for RKLB and FLY as SpaceX shifts to Starship."
       },
       {
-        "headline": "AST SpaceMobile Just Rallied 28% in a Week. Can ASTS Stock Make a \u2018Forever Floor\u2019 Out of $30?",
+        "headline": "Amazon\u2019s 120 Blue Origin Launches Aim at SpaceX\u2019s Profit Engine. Leo Trails Starlink 400-Plus to 11,000-Plus",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=1c44ed931d497fc7b75cc455f43ba7332361c19b1de98a759fee7d4d0a869542",
-        "datetime": 1796241845,
-        "summary": "A sharp rebound has carried AST SpaceMobile (NASDAQ:ASTS) back to the exact price two Wall Street firms just set as their target. AST SpaceMobile stock is up 28% over the past week to $30.13, near Berenberg\u2019s and Barclays\u2019 targets, climbing from $23.60 a week ago. The rebound follows a steep decline that pushed ASTS stock [\u2026]"
+        "url": "https://finnhub.io/api/news?id=003f6bd3c61e571dd5153b74ca9d723309aab76eeb4bddd8b9162ff2d4ebb60e",
+        "datetime": 1796358068,
+        "summary": "Key TakeawaysAmazon agreed to buy 120 New Glenn launches from Blue Origin to carry more than 5,000 next-generation Amazon Leo satellites to orbit, starting in 2029. Leo goes after Starlink, which earned $2."
       },
       {
-        "headline": "If I Could Buy Only 1 Beaten-Down Space Stock Before 2027, This Would Be It",
+        "headline": "Rocket Lab Rises 5%, AST SpaceMobile Advances 4% as Space Stocks Extend a Weeklong Rally; SpaceX Dips",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=2a93e8f36539374659e92c961cf32e49430ea27e472ff032845da091eb05ea0d",
-        "datetime": 1796236502,
-        "summary": "Not all space stocks have the same risk-versus-reward profile right now."
+        "url": "https://finnhub.io/api/news?id=273a57c9e152bd2bbb59dd3b0cbf5c6c9db1a75f90acf84344c868a9dd99622d",
+        "datetime": 1796320466,
+        "summary": "Space stocks are adding to a strong week, and the smaller names are doing most of the lifting. Rocket Lab (NASDAQ:RKLB) stock is at $61.37, up 5% in afternoon trading. That gain adds to a sharp weeklong run for the launch provider and satellite builder. AST SpaceMobile (NASDAQ:ASTS) stock is priced at $31.33, up 4%. [\u2026]"
       },
       {
-        "headline": "This Company\u2019s Backlog Could Tell Investors Something Important About Its Future",
+        "headline": "Prime Delivery: Amazon Orders 120 More Launches From Blue Origin",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=6a2cc410fe1f0cae61f65ede88617e5156838a078616ec26e66c694b52126599",
-        "datetime": 1796234615,
-        "summary": "Rocket Lab's stock has dropped far from its high, yet one number in its contracts suggests next year's sales are already spoken for. Can that visibility outweigh a delayed rocket, thinner margins, and a steep valuation?"
+        "url": "https://finnhub.io/api/news?id=c09fc1f25cae15a53553620a79a2c43521cf4d319990ba307f3936b1ce51c217",
+        "datetime": 1796309700,
+        "summary": "The New Glenn launches are set to begin in 2029 as Amazon builds out its rival to SpaceX\u2019s Starlink."
       },
       {
-        "headline": "Is AST SpaceMobile Stock Riskier Than It Feels?",
+        "headline": "How Low Could AST SpaceMobile Stock Fall?",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=260aabbdeef027ccf6299c419ca350a2b19aa155f648dab336c63d53f5a7cb28",
-        "datetime": 1796221245,
-        "summary": "If you own AST SpaceMobile stock, the past week probably felt like relief. The shares gained about 15% while the S&P 500 rose about 2%, and they closed at $29.55 on Tuesday, December 1. A week like that can make the risk feel smaller than it is."
+        "url": "https://finnhub.io/api/news?id=2756a2ec09ecf85ee58f548e7d9b6a38195b6e83e15735aed24f84c46b03e941",
+        "datetime": 1796298706,
+        "summary": "If you own AST SpaceMobile stock, the past week brought some relief, with the shares up about 28%. They closed at $30.13 on Wednesday, still about 77% below their highest close of the past year. That slide was the company's own, since the S&P 500 was little changed over the same months. If the wider market turns, a fall would come on top of it. So how low could the stock go."
       }
     ],
     "IREN": [
       {
-        "headline": "Elon Musk Warns of 'The Inevitable' as Bitcoin Crashes to 2024 Lows",
+        "headline": "What's Going On With IREN Stock Friday?",
         "source": "Benzinga",
-        "url": "https://finnhub.io/api/news?id=58e95214fcf2cf450b5223939bb9a75ebfc6f4d60d6cedde58bd6164f73111ba",
-        "datetime": 1796294135,
-        "summary": "Bitcoin hits its lowest since August 2024 as Elon Musk calls the cryptography threat &#39;the inevitable.&#39; IBIT, Strategy and Coinbase slide premarket."
+        "url": "https://finnhub.io/api/news?id=bca9ced3838417a5f90c41f0cf5de720e796a3878ee73498b342c29de363f612",
+        "datetime": 1796380392,
+        "summary": "IREN stock falls in Friday premarket trading as OpenAI revenue concerns and NVIDIA scrutiny weigh on AI shares."
       },
       {
-        "headline": "IREN Stock Falls in Pre-Market as Top Analyst Cuts Price Target by 22% \u2014 Here\u2019s Why",
+        "headline": "Nebius Soars 35% in a Week on Snowflake Expansion and Nasdaq-100 Hopes: SemiAnalysis\u2019 Dylan Patel Says It \u201cStruck Gold\u201d",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=36f084e086c926b5cad9a593bef526fbc44bab275a2a200aa1c563b5f0012c07",
-        "datetime": 1796247389,
-        "summary": "Shares of Australian data center operator IREN Limited (IREN) fell 3% to about $15 during Wednesday\u2019s pre-market session. This erased part of the previous day\u2019s 5.98% gain. However, IREN shares are also falling after four-star B. Riley Securities analyst Nick Giles slashed his price target by 22% to $50 on Monday, down from $64. However, Giles maintained his Buy rating on IREN, and the new target still implies about 217% upside. The analyst pointed to a discussion with Christopher Sailer, IREN\u2019s"
+        "url": "https://finnhub.io/api/news?id=fbfcf67536687caae65ce7a615398274518f64d0820efed7a52af0a16b0ce035",
+        "datetime": 1796338484,
+        "summary": "Key TakeawaysNebius shares jumped 35% in a week after Snowflake said it\u2019s expanding its cloud footprint with Nebius. CoreWeave and IREN bounced too, but Nebius had news of its own."
       },
       {
-        "headline": "Nebius Just Gained 18% in a Week. Can NBIS Stock Make a \u2018Forever Floor\u2019 Out of $100?",
+        "headline": "Trump Signs Data Center Energy Bill: Why It Matters",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=3438305f33908256bee430c8ac32f7d3c46a2ef2eddd65988e38e2d29f35e444",
-        "datetime": 1796242225,
-        "summary": "Nebius climbed back above a round number it traded under just days ago, and bulls and bears are already arguing over what happens next. One side sees a base for a backlog-driven run, while the other sees a trap waiting to spring."
+        "url": "https://finnhub.io/api/news?id=d18295f31e389eeb93830ac545bd1bcc684d6ad13e7fb0db0b02d2cc73e23e18",
+        "datetime": 1796336302,
+        "summary": "The BAAJA permitting bill would streamline energy, data center and other infrastructure projects."
       },
       {
-        "headline": "NBIS, CRWV, or IREN: The Neocloud Winner May Not Be the One Wall Street Expects",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=bf07b3223aad490e8e0e9195f4826458cf88d51068befb662a57aaca2782e734",
-        "datetime": 1796236655,
-        "summary": "All three neoclouds are backing the same AI compute shortage. I think experts are discounting the best one."
+        "headline": "Most Active Stocks: December 3, 2026",
+        "source": "ChartMill",
+        "url": "https://finnhub.io/api/news?id=f3a1fda9ef1b7df725e443b4e108151c1f250233f7345f7a0b1722a135584ad3",
+        "datetime": 1796324430,
+        "summary": "Most active stocks for December 3, 2026 included INV, AUID, NVDA, FGL, LAES and others, as trading was especially heavy in several low-priced shares."
       },
       {
-        "headline": "IREN stock gets a tough reality check from Wall Street",
+        "headline": "Bitcoin crash drags Strategy, Coinbase, Circle stocks down",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=1b5f96e6769d1e239e24c981ce99d93bf1e625a4f685d56de3181901e171e9b4",
-        "datetime": 1796230662,
-        "summary": "The analyst lowered earnings expectations following delays in IREN's Microsoft data center project but maintained a Buy rating."
+        "url": "https://finnhub.io/api/news?id=0b8875f912470ba56927f00443683affae425796e26d636b5184f8dc0cba8423",
+        "datetime": 1796320669,
+        "summary": "Bitcoin miners and other crypto stocks fell as the apex cryptocurrency slid and the rest of the crypto sector followed."
       }
     ],
     "CRSP": [
@@ -195,6 +195,20 @@
     ],
     "CAVA": [
       {
+        "headline": "Why Is Cava (CAVA) Up 3.3% Since Last Earnings Report?",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=38fada3a6517cce3919805751a18bc3c66b06bc92b17bfe8109e39c031226129",
+        "datetime": 1796398230,
+        "summary": "Cava (CAVA) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues."
+      },
+      {
+        "headline": "CAVA vs. Wendy's: Which Consumer Stock Is a Better Buy for 2027?",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=3877734937663c135fad27c1041cf2e8c8120522b14e9ccba4459e54923db0ca",
+        "datetime": 1796310121,
+        "summary": "CAVA's rapid growth comes with a steep valuation, while Wendy's franchise model offers a very different kind of appeal. The gap between them is wider than the menus suggest."
+      },
+      {
         "headline": "All Bets on Bold Flavor! CAVA Makes Its Las Vegas Debut",
         "source": "Yahoo",
         "url": "https://finnhub.io/api/news?id=0c1e9d90cde256315324359e739126e9ae2e47ec9f67910a52f21ad8eca885cd",
@@ -214,57 +228,43 @@
         "url": "https://finnhub.io/api/news?id=7bbb7f64abbd745c22eb16b9a5f7cbf717e8431b7b9391a2f5384396425c80a4",
         "datetime": 1796132822,
         "summary": "Investing.com -- TD Cowen has released its Best Ideas 2027 list, naming CAVA Group as a top pick. The Mediterranean restaurant chain stands out for its category leadership, digital capabilities, and long-term growth potential."
-      },
-      {
-        "headline": "TD Cowen Reiterates Buy on Cava Group, Maintains $76 Price Target",
-        "source": "Benzinga",
-        "url": "https://finnhub.io/api/news?id=ff9f70587aec6960ee917507e3dc14e09a9773478d03bcfda4911c501a04bc8c",
-        "datetime": 1796120855,
-        "summary": "TD Cowen  analyst Andrew M. Charles   reiterates Cava Group (NYSE:CAVA) with a Buy and maintains $76 price target."
-      },
-      {
-        "headline": "Qualcomm, Cava, and Dutch Bros Earnings and a Robotics IPO",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=ae8df20ec2c832a41ed56da5bca857c4a93010308a351e918373c0809241d67e",
-        "datetime": 1795802762,
-        "summary": "Knowing how to control one\u2019s emotions can be just as important as picking the right stocks. Plus, Qualcomm, Cava, and Dutch Bros earnings and a first look at robotics stock Agility Robotics."
       }
     ],
     "MELI": [
       {
-        "headline": "E-Commerce Today - Regal Logistics Introduces Comprehensive Port To Sale Fulfillment Service",
+        "headline": "Home Depot vs. MercadoLibre: Which Stock Is a Better Buy for 2027?",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=d95bcae7069705eb1edb82fc03719d8bf977a791b251ec3f6a82429de4cfe2df",
-        "datetime": 1796301441,
-        "summary": "Regal Logistics, a family-owned third-party logistics provider, has launched its 2027 Port to Sale Fulfillment Bench, aiming to support importers, retailers, and direct-to-consumer brands in expanding into retail and omnichannel fulfillment. This initiative responds to current challenges, including tariff shifts and port volatility, by offering a comprehensive service that manages product movement from port to consumer. The new team focuses on customizing fulfillment programs and maintaining..."
+        "url": "https://finnhub.io/api/news?id=3997923c85036a8dc854dea36ea98d5de064b110b9e4d40f98fafa42240417d3",
+        "datetime": 1796411404,
+        "summary": "Home Depot's steady dominance meets MercadoLibre's rapid Latin American expansion, and the numbers behind each growth story point to very different paths for the next year."
       },
       {
-        "headline": "What Makes MercadoLibre (MELI) A Latin American Wealth Creating Stock?",
+        "headline": "Why Is MercadoLibre (MELI) Down 2.2% Since Last Earnings Report?",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=6b0fd5d921497047275a2e386a033150a60144764a33f8326a2f962d3abf55af",
-        "datetime": 1796245986,
-        "summary": "MercadoLibre (NasdaqGS: MELI) is drawing fresh attention as a Latin American wealth-creating stock through its integrated e-commerce and financial services ecosystem. The firm is prioritising customer loyalty initiatives that may pressure near-term margins while aiming to deepen engagement across its marketplace and fintech platforms. Management is leaning into faster expansion of its advertising and credit operations as additional revenue engines within the wider MercadoLibre network. The..."
+        "url": "https://finnhub.io/api/news?id=08c217bff0e54274ddfcb4110788f2115024e39b6dc9593728fc02a1a07ce62d",
+        "datetime": 1796398209,
+        "summary": "MercadoLibre (MELI) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues."
       },
       {
-        "headline": "Former Hedge Fund Manager Shares Thoughts on 7 \u2018Blue Chip\u2019 Stocks at 52-Week Lows, Including Three He Loves",
+        "headline": "Michael Burry Can\u2019t Find A Price To Buy Oracle, Calls It A Potential \u2018WorldCom\u2019 \u2014 MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=152d0a72c49377e88b9d288a8bc24b0fbb709b3349ff594c9dd14538bc4705d4",
-        "datetime": 1796236208,
-        "summary": "Quick Read Former hedge fund manager Whitney Tilson reviewed seven blue-chip stocks trading near 52-week lows, naming Alphabet, Booking Holdings and Netflix as his favorites. He sees potential in those three but is more cautious on Uber, MercadoLibre, Bank of..."
+        "url": "https://finnhub.io/api/news?id=46ac2e39ab63db87f9145790ac10bcebcdd95c216082ba656999078018a5b4e8",
+        "datetime": 1796351951,
+        "summary": "Michael Burry's warning on Oracle comes after his model found no positive entry price that met his 15% annual return hurdle."
       },
       {
-        "headline": "Coupang (CPNG) vs. AMZN and MELI: Is the Market Undervaluing a Scaled E-Commerce Platform After Its Data Breach?",
+        "headline": "Dick's Sporting Goods vs. MercadoLibre: Which Stock Is a Better Buy for 2027?",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=5b3c679fe5fb3973cac17619b2409a871cac4b2035986e2b41c2b75040bf2449",
-        "datetime": 1796204320,
-        "summary": "Is CPNG a good stock to buy? We came across a bullish thesis on Coupang, Inc. on r/ValueInvesting by u/raytoei. Since the thesis was published on August 23rd, when CPNG shares were trading at $16.44, the stock has declined 13.19%, reflecting continued investor concerns about slowing e-commerce growth, competitive pressures, and the company\u2019s profitability outlook. In this [\u2026]"
+        "url": "https://finnhub.io/api/news?id=ad532044c46ed42b9f4447a33f7ee8d6ff1d5e1e2249f419166dab3c4d099993",
+        "datetime": 1796318532,
+        "summary": "Dick's leans on Foot Locker and more than 3,200 stores for reach, while MercadoLibre pairs Latin American e-commerce with a fintech arm that is growing fast."
       },
       {
-        "headline": "Here's How Much $1000 Invested In MercadoLibre 15 Years Ago Would Be Worth Today",
-        "source": "Benzinga",
-        "url": "https://finnhub.io/api/news?id=f2c0d6168999245ff324cf6b1ba5f059bfcd274fcd1245e7a0709857c2c5db76",
-        "datetime": 1796129115,
-        "summary": "MercadoLibre (NASDAQ:MELI) has outperformed the market over the past 15 years by 8.08% on an annualized basis producing an average annual return of 20.55%. Currently, MercadoLibre has a market capitalization of $78.17"
+        "headline": "My Top Growth Stock to Buy for 2027 Just Got 32% Cheaper",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=374a0c93d926ff6b50bbb285171fa1857119d7c6a3c9a5b9bf132537d09295dc",
+        "datetime": 1796316573,
+        "summary": "Sales are growing at a pace few companies match, and the stock has fallen anyway. Here is why the market's three biggest worries look smaller up close."
       }
     ],
     "OKLO": [
