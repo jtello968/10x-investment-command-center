@@ -1,88 +1,95 @@
 {
-  "generatedAt": "2026-12-08T02:58:33.464407+00:00",
+  "generatedAt": "2026-12-09T00:05:46.082209+00:00",
   "quotes": {
     "RKLB": {
-      "current": 54.49,
-      "changePct": -2.5746,
-      "change": -1.44,
-      "previousClose": 55.93
+      "current": 57.14,
+      "changePct": 4.8633,
+      "change": 2.65,
+      "previousClose": 54.49
     },
     "ASTS": {
-      "current": 26.89,
-      "changePct": -3.7581,
-      "change": -1.05,
-      "previousClose": 27.94
+      "current": 27.18,
+      "changePct": 1.0785,
+      "change": 0.29,
+      "previousClose": 26.89
     },
     "IREN": {
-      "current": 13.27,
-      "changePct": -8.3564,
-      "change": -1.21,
-      "previousClose": 14.48
+      "current": 13.35,
+      "changePct": 0.6029,
+      "change": 0.08,
+      "previousClose": 13.27
     },
     "CRSP": {
-      "current": 46.12,
-      "changePct": -0.2379,
-      "change": -0.11,
-      "previousClose": 46.23
+      "current": 45.45,
+      "changePct": -1.4527,
+      "change": -0.67,
+      "previousClose": 46.12
     },
     "CAVA": {
-      "current": 61.02,
-      "changePct": 1.8868,
-      "change": 1.13,
-      "previousClose": 59.89
+      "current": 61.37,
+      "changePct": 0.5736,
+      "change": 0.35,
+      "previousClose": 61.02
     },
     "MELI": {
-      "current": 1467.1,
-      "changePct": -0.8408,
-      "change": -12.44,
-      "previousClose": 1479.54
+      "current": 1479.13,
+      "changePct": 0.82,
+      "change": 12.03,
+      "previousClose": 1467.1
     },
     "OKLO": {
-      "current": 18.52,
-      "changePct": -6.2753,
-      "change": -1.24,
-      "previousClose": 19.76
+      "current": 19.08,
+      "changePct": 3.0238,
+      "change": 0.56,
+      "previousClose": 18.52
     }
   },
   "news": {
     "RKLB": [
       {
-        "headline": "Musk Says Starship Stacking Will Be \u201cFully Automated\u201d and Cut to Under 5 Minutes",
+        "headline": "Rocket Lab Will Use \u201c50% of Neutron\u2019s Capacity\u201d for Its Own Satellites: Straight Out of the SpaceX Playbook",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=5978fa7648dd89b36a3110452e8e02852c519cc77de455349fe534bfe715e19e",
-        "datetime": 1796682918,
-        "summary": "Key TakeawaysElon Musk says Starship stacking will be fully automated and cut to under 5 minutes, from about 30 minutes for the main lift today. A faster stack saves little next to a 32-hour pad recycle and weeks of refurbishment, but it removes one more manual step between flights."
+        "url": "https://finnhub.io/api/news?id=d5b6a76d0d4ebdab732d13f79c28c60dfbcce38407d83eb311ce1eebedf05de3",
+        "datetime": 1796762380,
+        "summary": "Key TakeawaysRocket Lab CEO Peter Beck says 50% of Neutron\u2019s capacity will go to launching the company\u2019s own spacecraft. SpaceX runs the same model, and it\u2019s the right move for Rocket Lab."
       },
       {
-        "headline": "Scott Galloway Wants SpaceX Nationalized: Musk Controls \u201cTwo-Thirds of the Active Satellites\u201d",
+        "headline": "Scott Galloway Says Investors Paid \u201c80 Times Revenue\u201d for SpaceX. Gary Black Calls It Cheaper Than Tesla. Who\u2019s Right?",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=2c0fb18785a10e64f834636cbc542a55a1868b36dfa4394798207c70e041f33a",
-        "datetime": 1796669525,
-        "summary": "Key TakeawaysScott Galloway wants Washington to control SpaceX\u2019s national security decisions, since Elon Musk controls two-thirds of the active satellites in orbit. He held up Boeing and Lockheed Martin as better governed, but the Space Force moved six launches to SpaceX when their joint venture\u2019s rocket was grounded this year."
+        "url": "https://finnhub.io/api/news?id=0bd41ee9edf16719b4e96c3a616688ffb6d7928992a0367004c438dcd7709207",
+        "datetime": 1796761200,
+        "summary": "Key TakeawaysTesla and SpaceX called off merger talks on Dec. 7, so SpaceX now trades on its own valuation."
       },
       {
-        "headline": "\u2018A Little Bit Late and It [Be] Reliable\u2019: Rocket Lab\u2019s CEO Refused to Rush Neutron, and It Just Cleared a Key Test",
+        "headline": "Elon Musk\u2019s SpaceX Will Launch Rocket Lab\u2019s Satellites for the Space Force. Rocket Lab Just Rose 4%. Here\u2019s What It Means for a 65-Year-Old With $100,000 in Rocket Lab",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=00874c5dab95c749a17a09822f0f0655285db36d715313ba8617e0170ca8886b",
-        "datetime": 1796662407,
-        "summary": "Rocket Lab's rebuilt Neutron dome just passed a key inspection, and Peter Beck's refusal to rush the rocket could finally work for the company."
+        "url": "https://finnhub.io/api/news?id=e9e070a533cae88c02de94955ad1c05fa213bcab07586299765988427ed462a5",
+        "datetime": 1796760524,
+        "summary": "The Space Force just handed Rocket Lab's satellites to its fiercest launch rival, and investors cheered anyway. For a retiree still sitting on a painful paper loss, the real question is what happens next with Neutron."
       },
       {
-        "headline": "Elon Musk\u2019s $3.5 Trillion SpaceX-Tesla Merger Just Fell Apart. SpaceX Investors May Have Dodged a Bullet.",
+        "headline": "Coherent And 2 High Growth Stocks To Watch",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=0e38fe97301fa3a8b566e570883344dcb0600c4bf4f5dc01023371339a87e749",
-        "datetime": 1796661914,
-        "summary": "Both sides walked away from the table over price, but only one stock is bleeding. While Tesla absorbs the blow, SpaceX faces a lockup test and a shared chip fab that still ties the two Musk companies together."
+        "url": "https://finnhub.io/api/news?id=5b46f4c6eb756cefafc45a85b3b7b0202de4aa18b9601cbfaa5d871b3fc73bdc",
+        "datetime": 1796757256,
+        "summary": "Global debt has reached a record US$372t as governments and AI focused businesses compete for funding, which makes reliable balance sheets and clear earnings potential matter even more. Investors hunting for long term growth are paying closer attention to companies that are expected to lift profits while still keeping finances in check. This article breaks down three such stocks from a high quality growth screener that filters for both. The three stocks highlighted here offer a compelling..."
       },
       {
-        "headline": "Why Nvidia, Amazon, and OpenAI Are Buying Blue Origin Stock",
+        "headline": "Why Fools Keep Buying \"Overvalued\" Rocket Lab",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=87cb988c345e0894dc8e47058730249ab46b3c256a5d2e69d3f3222149f4014f",
-        "datetime": 1796656020,
-        "summary": "Blue Origin just raised another $10 billion to help challenge SpaceX\u2019s launch dominance."
+        "url": "https://finnhub.io/api/news?id=2a8ef489e9ff6494258944ce857737f7bc7cdd3afc85b378b214c5a618c72dd0",
+        "datetime": 1796752804,
+        "summary": "Analysts on both Team Rule Breakers and Team Hidden Gems have backed Rocket Lab through a wild ride."
       }
     ],
     "ASTS": [
+      {
+        "headline": "Starlink Offers Tesla Owners a $99 Mini Through December 31. SpaceX Is Already Selling to Tesla\u2019s Base",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=b2d97f83b45edc91a738f05546d12a26920f38b940fbd74366364ef5382a3903",
+        "datetime": 1796729718,
+        "summary": "Key TakeawaysUntil December 31, Starlink is offering Tesla owners in the U. S."
+      },
       {
         "headline": "Musk Says Starship Stacking Will Be \u201cFully Automated\u201d and Cut to Under 5 Minutes",
         "source": "Yahoo",
@@ -110,50 +117,43 @@
         "url": "https://finnhub.io/api/news?id=00ba929fa14e12ac0c498bc5fb11cb85e6064b3ac035d251829821844985c4ad",
         "datetime": 1796635349,
         "summary": "Key TakeawaysSpaceX static-fired Starship 43 and has a Super Heavy booster ready to ship to Florida, its planned second Starship site. Texas alone can\u2019t support the twice-weekly Starship flights SpaceX is targeting by the end of 2027."
-      },
-      {
-        "headline": "What Makes Planet Labs (PL) a Compelling Idea for 2027?",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=308ee857a7d94b48183aaada9f757e82bf131a8c242fbc6f0d3d2c5f8a9efa8e",
-        "datetime": 1796604956,
-        "summary": "We just published the list of the 10 Stocks That Will Make You Rich in 2027 and Planet Labs PBC (NYSE:PL) ranked 8th on this list. As 2026 enters its final quarter, investors are already looking forward to what the coming year may offer. Investors will have a wide array of opportunities at their disposal [\u2026]"
       }
     ],
     "IREN": [
       {
-        "headline": "Wall Street is sorting the AI trade by who can pay for it",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=dc972c25a0afcb8b2b022e73f5f9838a37dca66eb2214c8ec9e37aadcc68c022",
-        "datetime": 1796682130,
-        "summary": "Microsoft, Amazon, Google and Meta held up today while CoreWeave, Oracle, Nebius and IREN sold off. Deirdre Bosa explains why that split is about to get wider. With the Fed set to hike again this week, the neoclouds that borrow billions to buy Nvidia chips before they have customers are getting squeezed: Bloomberg Intelligence just cut its 2027-2030 neocloud spending forecast by 40%, CoreWeave's bonds were yielding around 18% versus 5% for Treasuries, and the company chose to dilute shareholders with a $3 billion stock sale instead."
+        "headline": "Market Outlook 2027: Forces Shaping The Next Frontier",
+        "source": "SeekingAlpha",
+        "url": "https://finnhub.io/api/news?id=c93a58b24b6685f590f647828b87a673e2634af327d09f0c408429cafe8a923d",
+        "datetime": 1796734807,
+        "summary": "The 2027 market outlook weighs 2.1%-2.6% U.S. growth and AI spending expected above $900 billion against inflation, tariffs, and geopolitical volatility."
       },
       {
-        "headline": "Wall Street is getting pickier about the AI build-out. Here's how.",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=acbb204f956315e209e442aa814d5b8af48652cc399cb1486189171b0f6bb2f0",
-        "datetime": 1796679501,
-        "summary": "CoreWeave (CRWV), Oracle (ORCL), Nebius (NBIS), and IREN (IREN) stocks are selling off on Monday as the AI build-out enters a more expensive \u2014 and selective \u2014 phase. Deirdre Bosa takes a closer look."
+        "headline": "Capital, Not GPUs, Is The Scarcest Asset In AI: IREN Can't Match SpaceX (Downgrade)",
+        "source": "SeekingAlpha",
+        "url": "https://finnhub.io/api/news?id=5a1bc251945a01401b5f04497366d598f551a4fa12656c2ff2737f77dde7f2a8",
+        "datetime": 1796729934,
+        "summary": "IREN Limited is a Hold, as it cut its FY27 CapEx plan from $25 to 30 billion to ~$20 billion, and $6 billion of the remaining program is still unfunded."
       },
       {
-        "headline": "Nebius, CoreWeave, and IREN compared: balance sheet, growth, and risk",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=6df2c16bf67bd6a94dc3f56f8bc4c9b104d1ba010aa8417bc9f280caf001d6a0",
-        "datetime": 1796678722,
-        "summary": "Investing.com -- Nebius Group NV (NBIS) offers the best mix of upside and survivability. It is not the cheapest name. CoreWeave Inc (CRWV) has the most revenue but the heaviest debt. IREN Ltd (IREN) is the highest-risk option. This is a read of the data, not a recommendation."
+        "headline": "IREN: This Is A $9.99 Stock",
+        "source": "SeekingAlpha",
+        "url": "https://finnhub.io/api/news?id=caf6228573dda4a290bd597e765cf9084fde5705903e37a0137f2cfeac3db552",
+        "datetime": 1796729400,
+        "summary": "IREN Limited remains a Sell, as the $9.99 intrinsic value is 31% below the stock price, with financing and execution risks unresolved."
       },
       {
-        "headline": "\u2018Nearly Every Enabling Condition Has Since Weakened,\u2019 Says Bloomberg Intelligence\u2019s Mandeep Singh of AI Cloud Spending. IREN Is Down 8% and Has Lost 65% This Year",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=ff5c6b52e77c1f91bd713202129abef28a745d1e0c3788245a3a287cfb09618a",
-        "datetime": 1796673783,
-        "summary": "A steep cut to a closely followed forecast for AI cloud spending is landing on the companies racing to build that capacity. IREN (NASDAQ:IREN) stock has fallen to $13.30 in afternoon trading, down 8%. The slide adds to a 39% decline over the past month and a 65% loss year to date (YTD). Bloomberg Intelligence [\u2026]"
+        "headline": "IREN Limited: The $6 Billion Question Behind The 70% Crash",
+        "source": "SeekingAlpha",
+        "url": "https://finnhub.io/api/news?id=40be0c36034276b11bc745115bf1e7f745c07184f08fdd5e31d17888fcece653",
+        "datetime": 1796705990,
+        "summary": "The bull case for IREN stock: $200 million in AI revenue and $1 billion operating ARR, with $6 billion still needed for contracted projects."
       },
       {
-        "headline": "TeraWulf Sinks 6% as AI Selloff Deepens and Neocloud Spending Forecast Is Cut 40%",
+        "headline": "Why CoreWeave, not Microsoft, takes Bloomberg's deepest cut",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=0a27cbbfb4d525981590d28e5ce4833235469788ee2a19422f9a0e4b458c00e1",
-        "datetime": 1796667832,
-        "summary": "Key TakeawaysTeraWulf fell 6% today with IREN and Cipher Digital after Bloomberg Intelligence cut its neocloud spending forecast about 40%. TeraWulf plans about $5 billion of high-yield bonds for Anthropic\u2019s Kentucky campus as lenders demand more from neoclouds."
+        "url": "https://finnhub.io/api/news?id=d4dea4e1d27a8d1e0feccaa4b140ad27c038c80e8b6a8a3441c3c0de087cc84c",
+        "datetime": 1796698980,
+        "summary": "Bloomberg Intelligence trimmed spending forecasts for Microsoft and Amazon, too. What leaves CoreWeave far more exposed has little to do with demand."
       }
     ],
     "CRSP": [
@@ -232,6 +232,20 @@
     ],
     "MELI": [
       {
+        "headline": "MercadoLibre's AI Ad Tools Aim to Unlock Higher Seller Spending",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=03b6388b5a102ed61abc9c4a393329886915081fba5b3384361b895979d1e694",
+        "datetime": 1796744460,
+        "summary": "MercadoLibre's AI-powered ad tools are boosting campaign relevance and simplifying management, creating opportunities to unlock higher seller advertising spending."
+      },
+      {
+        "headline": "MercadoLibre (MELI) Stock Has Made Investors Rich Before. Could It Do It Again?",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=33ee3d132b0ec36cfa4b8d8a8174713195b6e72f6ca399fa64d1d88a247fbb56",
+        "datetime": 1796744102,
+        "summary": "The stock has averaged double-digit gains in many years, but it's down sharply over the past year, presenting an attractive opportunity."
+      },
+      {
         "headline": "MercadoLibre (MELI) Stock for the Next 3 Years: Buy, Hold, or Avoid?",
         "source": "Yahoo",
         "url": "https://finnhub.io/api/news?id=625ec262c106e67ccb239c898f3eed7e4548d503ec00e4247a0202a2919aa686",
@@ -251,23 +265,16 @@
         "url": "https://finnhub.io/api/news?id=ef50343576291b8ebadc41312e7044b90803373a95dfec894df7f4b7119c05d6",
         "datetime": 1796491202,
         "summary": "Investors have been pricing in the worst-case scenario while ignoring the bigger bullish picture and forgetting that most of the recent sociopolitical rhetoric is just noise."
-      },
-      {
-        "headline": "Alibaba vs. MercadoLibre: Which International Stock Is a Better Buy for 2027?",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=d04ac652000abda83d17ed150b4a70bd134d28af8bea08d15fc6e51fd7501655",
-        "datetime": 1796484781,
-        "summary": "Alibaba's cloud and AI push meets MercadoLibre's Latin American growth engine, and the valuation gap may matter more than either story."
-      },
-      {
-        "headline": "MercadoLibre Just Dropped 15% in a Month. Is \u201cThe Price of the Habit\u201d Worth Paying?",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=3c19c32d40ec57bb9acec151f12b9eb5c8eb98b8044476e00e7ca69c52a6760b",
-        "datetime": 1796460078,
-        "summary": "Key TakeawaysMercadoLibre stock fell 15% in the past month, most of it after a third-quarter report in which operating income fell 6% on 45% revenue growth. Management says free shipping is building buying habits, and its cost per shipment in Brazil is already falling."
       }
     ],
     "OKLO": [
+      {
+        "headline": "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=8ce674db23f8435436c32a3e8b0d2d5e623ab7cb65b60f3334cc1fa90cd3c04b",
+        "datetime": 1796702364,
+        "summary": "On Monday, the technology trade on Wall Street took a sharp hit amid the ongoing Nvidia scandal and the end of potential merger talks between Tesla and SpaceX."
+      },
       {
         "headline": "Oklo Signs Multi-Year Americium-241 Supply Agreements With Zeno Power for Lunar Applications",
         "source": "Yahoo",
@@ -295,13 +302,6 @@
         "url": "https://finnhub.io/api/news?id=a23d68a29ea7c0de08b2fa25455394560e76bfb59464ab3e6dc3349f1e7e3694",
         "datetime": 1796645359,
         "summary": "Oklo (OKLO) is back in focus after it reported a joint engineering trial in Oklahoma, where partners used standard oilfield equipment to test deep borehole nuclear waste canister handling. Even with the Oklahoma trial reinforcing Oklo\u2019s broader fuel cycle ambitions, the share price has been under heavy pressure, with the stock down 13.03% on a 1 day basis, 54.38% over 90 days, and 74.60% year to date. By contrast, the 5 year total shareholder return of 99.80% highlights a very different long..."
-      },
-      {
-        "headline": "What's Going On With Oklo Stock Monday?",
-        "source": "Benzinga",
-        "url": "https://finnhub.io/api/news?id=b885004b55cbae5f4f563cc75b822eaf7d72f9fab7417f2f2bb005203d817310",
-        "datetime": 1796640461,
-        "summary": "Oklo stock nears its 52-week low of $17.28 as AI spending concerns hit nuclear plays. Read more about OKLO&#39;s slide."
       }
     ]
   }
