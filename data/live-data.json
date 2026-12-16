@@ -1,88 +1,102 @@
 {
-  "generatedAt": "2026-12-16T06:33:10.842952+00:00",
+  "generatedAt": "2026-12-16T21:44:02.900206+00:00",
   "quotes": {
     "RKLB": {
-      "current": 57.02,
-      "changePct": 0.1757,
-      "change": 0.1,
-      "previousClose": 56.92
+      "current": 53.79,
+      "changePct": -5.6647,
+      "change": -3.23,
+      "previousClose": 57.02
     },
     "ASTS": {
-      "current": 22.98,
-      "changePct": -1.9206,
-      "change": -0.45,
-      "previousClose": 23.43
+      "current": 23.02,
+      "changePct": 0.1741,
+      "change": 0.04,
+      "previousClose": 22.98
     },
     "IREN": {
-      "current": 11.84,
-      "changePct": 2.5997,
-      "change": 0.3,
-      "previousClose": 11.54
+      "current": 12.29,
+      "changePct": 3.8007,
+      "change": 0.45,
+      "previousClose": 11.84
     },
     "CRSP": {
-      "current": 39.4,
-      "changePct": -0.0761,
-      "change": -0.03,
-      "previousClose": 39.43
+      "current": 39.05,
+      "changePct": -0.8883,
+      "change": -0.35,
+      "previousClose": 39.4
     },
     "CAVA": {
-      "current": 55.99,
-      "changePct": -3.7642,
-      "change": -2.19,
-      "previousClose": 58.18
+      "current": 54.69,
+      "changePct": -2.3218,
+      "change": -1.3,
+      "previousClose": 55.99
     },
     "MELI": {
-      "current": 1394.98,
-      "changePct": -2.0379,
-      "change": -29.02,
-      "previousClose": 1424
+      "current": 1418.38,
+      "changePct": 1.6774,
+      "change": 23.4,
+      "previousClose": 1394.98
     },
     "OKLO": {
-      "current": 18.23,
-      "changePct": -0.9777,
-      "change": -0.18,
-      "previousClose": 18.41
+      "current": 18.6,
+      "changePct": 2.0296,
+      "change": 0.37,
+      "previousClose": 18.23
     }
   },
   "news": {
     "RKLB": [
       {
-        "headline": "A Rocket Maker, a Conglomerate, and a Snack Giant: The Best 3 Stocks to Buy for 2027 Outside of Tech",
+        "headline": "Rocket Lab Sinks 6% as FCC Clears $8 Billion Iridium Deal: Beck Says It\u2019s \u201cAll-Systems-Go\u201d",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=0146a7241aef33eb776533cab7200c8371e6e915f26ba2bc85d4fe86f015e421",
-        "datetime": 1797383462,
-        "summary": "One needs a new rocket to fly in 2027, and one needs almost nothing to change."
+        "url": "https://finnhub.io/api/news?id=16b601c35d7e1f195d5e5d0913d0a793c323bfd46439f8df41f64dd2952e30e7",
+        "datetime": 1797449717,
+        "summary": "Key TakeawaysRocket Lab fell 6% today after saying its roughly $8 billion Iridium Communications deal should close on or about Dec. 17."
       },
       {
-        "headline": "3 Dates in 2027 That Will Decide Where Rocket Lab Stock Goes Next",
+        "headline": "Why RocketLab Stock Is Down Today",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=8b402da670641b7d8aa1ff80d8387f7bace19c6daf38ec02df236125d1e394e2",
-        "datetime": 1797371521,
-        "summary": "Investors should keep an eye on the Neutron, the Iridium acquisition, and its NASA launches."
+        "url": "https://finnhub.io/api/news?id=ff1ae2da71d2e38e2696b3084ff9a1c61838eb1e1c10054298fde4a642f109fd",
+        "datetime": 1797449101,
+        "summary": "Rocket Lab's Iridium deal just cleared its last regulatory hurdle, yet the stock is falling."
       },
       {
-        "headline": "RKLB, IRDM Stocks Edge Higher After FCC Clears Rocket Lab's $8B Iridium Takeover",
+        "headline": "Investor Alert: Rocket Lab's $8 Billion Acquisition of Iridium Communications Just Received FCC Approval",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=5b58b9f2a4300f56d954d4eb58dcdb9d11547be4f9b573d3abb1c4ba87454610",
-        "datetime": 1797370476,
-        "summary": "The FCC approval covers the company\u2019s acquisition of Iridium\u2019s licenses covering 8 megahertz of L-band spectrum for direct-to-device services, its operational constellation of 66 low-Earth-orbit satellites and associated ground facilities."
+        "url": "https://finnhub.io/api/news?id=064c99ff366fd1952eed58f9fcddbad14260564af33aefdefcb3f244125fa8fd",
+        "datetime": 1797449101,
+        "summary": "Rocket Lab's acquisition of Iridium has cleared its final regulatory hurdle. Here's what it means for investors."
       },
       {
-        "headline": "Rocket Lab Lands $591 Million Viasat Deal",
+        "headline": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today\u2019s Market",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=b72f2101940b774d3ae529e06aa9ce872bb7fd7c8e5ce2488e9419d718c7697f",
-        "datetime": 1797369301,
-        "summary": "A big satellite order shows what Rocket Lab can build while its big rocket is still on the ground."
+        "url": "https://finnhub.io/api/news?id=7ded866927ea83ef5d81c234fb88dec077646c819ee20fdb5f9ab8f42ef938bd",
+        "datetime": 1797443520,
+        "summary": "Many AI-related stocks rise on Wednesday."
       },
       {
-        "headline": "FCC Approves Rocket Lab\u2019s Acquisition of Iridium Communications",
+        "headline": "Stock Market Midday, Dec. 16: Markets Muted, Micron Gains 6%",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=f755127a46f2e21f82be97e3c9d6c467bb3b010615f9f93c51e4d8069fb9b278",
-        "datetime": 1797369000,
-        "summary": "FCC Approves Rocket Lab\u2019s Acquisition of Iridium Communications The FCC has approved Rocket Lab's acquisition of Iridium Communications. LONG BEACH, Calif., Dec. 15, 2026 (GLOBE NEWSWIRE) -- Rocket Lab Corporation (Nasdaq: RKLB) (\u201cRocket Lab\u201d), a global leader in launch services and space systems, today announced that it has received approval from the Federal Communications Commission for its previously disclosed acquisition of Iridium Communications Inc. (Nasdaq: IRDM) (\u201cIridium\u201d). All required"
+        "url": "https://finnhub.io/api/news?id=48fa5fe9c46bda9a894489309385ca3bda580e89994908e35443ac2dd455310e",
+        "datetime": 1797442709,
+        "summary": "Stocks hold near flat as investors weigh retail sales data and signs of a shaky recovery, today, Dec. 16, 2026."
       }
     ],
     "ASTS": [
+      {
+        "headline": "What's Going On With SpaceX Stock Wednesday?",
+        "source": "Benzinga",
+        "url": "https://finnhub.io/api/news?id=8882e5a5643ed61f3604a782e73bb8303cb73bdc628f5f0c0dbb827e15f0e5f2",
+        "datetime": 1797408468,
+        "summary": "SpaceX shares gain premarket as Nasdaq futures climb and investors weigh Tesla merger hopes and SpaceX&#39;s mobile network plans."
+      },
+      {
+        "headline": "AST SpaceMobile: Why I Remain Bullish Despite The Crash",
+        "source": "SeekingAlpha",
+        "url": "https://finnhub.io/api/news?id=c32f257e6b0c69ac4de2d5a95e405b70cffc83b8252fd40a4d421ff43899f11e",
+        "datetime": 1797406500,
+        "summary": "The bull case for AST SpaceMobile: agreements with over 60 operators reach 3 billion subscribers and reduce customer acquisition costs."
+      },
       {
         "headline": "SpaceX Has More Satellites. Can AST SpaceMobile Still Win the Race to Connect Smartphones?",
         "source": "Yahoo",
@@ -103,23 +117,23 @@
         "url": "https://finnhub.io/api/news?id=6657cb14f97aceb212a2786ede2b43c71d5d1525699b8042d71099df0865032d",
         "datetime": 1797340127,
         "summary": "Key TakeawaysPlanet Labs stock is down 40% in 2026. The company started selling new stock in June, and SpaceX\u2019s IPO pulled money away from smaller space stocks such as AST SpaceMobile and Rocket Lab."
-      },
-      {
-        "headline": "ASTS Nears 52-Week Low Despite BlueBird 19 Shipment \u2014 This Fund Sees Manufacturing Delays Ending, Up To 75% Launch Savings Ahead",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=268309728550fa439ea2f8a87cc6a0a7a6a5abf9a6834faa2455c18e61d968c1",
-        "datetime": 1797306972,
-        "summary": "Hennessy Focus Fund believes AST\u2019s manufacturing delays may be over as production advances through BlueBird 53."
-      },
-      {
-        "headline": "SpaceX Has Cooled Off Since Its June Peak: Why Goldman Sachs Sees 67% Upside",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=7e4b45159386cb1061606dd3e8f72857627cfec550561371472c1c151625bc9e",
-        "datetime": 1797293198,
-        "summary": "Key TakeawaysGoldman Sachs reiterated its Buy rating and $245 price target on SpaceX on Dec. 14, 67% above that day\u2019s close."
       }
     ],
     "IREN": [
+      {
+        "headline": "Nebius: I Missed It Last Year, I Won't This Time",
+        "source": "SeekingAlpha",
+        "url": "https://finnhub.io/api/news?id=2ef9ba3b7265de5808675a1e916a88e4cc4670920f50b1a08b3eca6315716d1b",
+        "datetime": 1797433242,
+        "summary": "Nebius is a Platinum-rated neocloud with a backlog of $38.7B. Management expects 2027 revenue to quadruple, citing strong confidence in building and selling their capacity."
+      },
+      {
+        "headline": "CoreWeave Is Down 42% in 2026: Dead Money, or Due for a Bounce?",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=fa6d8fb2d941a46f123934c8a84c99dee38e758757e89b40a247a1548f846fde",
+        "datetime": 1797414396,
+        "summary": "Key TakeawaysCoreWeave stock is down 42% in 2026 as worries over how it pays for its AI buildout outweighed a $132. 5 billion backlog and a raised outlook."
+      },
       {
         "headline": "BTIG\u2019s $65 Target Says IREN\u2019s 83% Selloff Went Too Far",
         "source": "Yahoo",
@@ -140,20 +154,6 @@
         "url": "https://finnhub.io/api/news?id=9b5c6cab32a51d80fe3b22d45dd4034af38b098c55934194f4cdb61c33668c8a",
         "datetime": 1797357600,
         "summary": "Scott Melker discusses Strategy (MSTR) hitting its lowest stock close since February 2024 as bitcoin (BTC-USD) holders and miners contend with a bearish market. \"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto."
-      },
-      {
-        "headline": "TeraWulf Rises 5% as Anthropic Reportedly Agrees to Help Pay Interest on $5.25 Billion Bond",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=946a3738fad320ac8e5706f2b18d7a6b2e323df62918e59145d710d9f299efeb",
-        "datetime": 1797354899,
-        "summary": "Key TakeawaysTeraWulf rose 5% today after Bloomberg reported that Anthropic will help pay the interest on TeraWulf\u2019s planned $5. 25 billion of notes."
-      },
-      {
-        "headline": "IREN Rises 4% on Bullish New Street Call as Oracle Says Its AI Build Is \u201cFully Funded\u201d",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=34200064cf78dae612f57f64f9dd886c15044c42c679c15b02d26bc6a83a0b49",
-        "datetime": 1797354221,
-        "summary": "Key TakeawaysIREN rose 4% after Oracle said it\u2019s fully funded through fiscal 2030 and New Street Research initiated coverage at Buy. Oracle is pushing about $110 billion of build costs onto customers and suppliers, and Microsoft is prepaying part of IREN\u2019s Dell GPUs."
       }
     ],
     "CRSP": [
@@ -195,6 +195,20 @@
     ],
     "CAVA": [
       {
+        "headline": "DRI to Post Q2 Earnings: Pricing, Traffic and Costs Take Center Stage",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=e8ce997ba8e0fdb769a12fe8402bb4fc5598a5cb8162622adaa44998ff87ca54",
+        "datetime": 1797432540,
+        "summary": "Darden heads into fiscal Q2 earnings with higher sales and EPS estimates, but traffic gains, pricing and cost pressures will determine the outcome."
+      },
+      {
+        "headline": "CAVA (CAVA) Stock Could Be 14% Above Fair Value As Growth Targets Expand",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=31a9a8899a40ade0f2331b6fa16adb70f7e332812f00896f815e74cdf54624ba",
+        "datetime": 1797408662,
+        "summary": "CAVA Group has delivered a 36.7% gain over the past three years, even with recent weakness, which puts fresh attention on whether the current share price lines up with the cash this business can generate. With the stock now around US$55.99 after a softer few weeks, investors are increasingly asking how the cash flow story compares with the growth narrative. CAVA Group\u2019s 36.7% return over three years puts meaningful expectations into the share price, so the key issue is whether cash..."
+      },
+      {
         "headline": "CAVA Group (CAVA) Expands And Refreshes Its Menu, Is The Valuation Already Rich?",
         "source": "Yahoo",
         "url": "https://finnhub.io/api/news?id=c9f534f9a4abbb1b1d5459b22a669892bd636681947af59b2e6726c056d302f9",
@@ -214,20 +228,6 @@
         "url": "https://finnhub.io/api/news?id=5abde377e47612a2864dcad43a7bbc4e1448b3490f23093a1bd5df6d026443fa",
         "datetime": 1797376610,
         "summary": "CAVA Group (NYSE:CAVA) has launched a seasonal menu refresh that brings back and updates several fan-favorite items. The company introduced a new digital-only Glazed Salmon + Rice bowl, available exclusively through its app and online ordering channels. CAVA opened its first Nevada restaurant as part of its ongoing national rollout, extending its presence into a new state. The new Glazed Salmon + Rice bowl and CAVA's entry into Nevada tell only part of the story for this fast-casual chain..."
-      },
-      {
-        "headline": "Chipotle Is Near Its High. Wells Fargo Sees More Upside",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=206e21c1a639ca4b486a6b2e76a50d199e26a6f8200acedc4e3a47e21f131ad0",
-        "datetime": 1797348105,
-        "summary": "Key TakeawaysWells Fargo kept its Overweight rating on Chipotle Mexican Grill on Dec. 14 and raised its price target to $45 from $40, 19% above the stock\u2019s Dec."
-      },
-      {
-        "headline": "Why CAVA Still Has Plenty of Upside to Chase in 2027",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=0c11f104e4d68bdca6378dddc91ebb70caf127ec3e30440d0bfd53c2d1a041d8",
-        "datetime": 1797335391,
-        "summary": "CAVA eclipsed store No. 500 in Q3, pacing ahead of schedule on its way to roughly 1,000 by 2032. The 2010-founded brand (CAVA\u2019s sit-down roots date to 2006) today spans 30 states and Washington, D.C. Overall count is up 20.5 percent over last year. For this trajectory and other reasons, analyst TD Cowen named CAVA [\u2026]"
       }
     ],
     "MELI": [
