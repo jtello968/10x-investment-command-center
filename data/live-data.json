@@ -1,162 +1,169 @@
 {
-  "generatedAt": "2026-12-17T18:25:57.035176+00:00",
+  "generatedAt": "2026-12-18T18:07:00.368867+00:00",
   "quotes": {
     "RKLB": {
-      "current": 55.32,
-      "changePct": 2.8444,
-      "change": 1.53,
-      "previousClose": 53.79
+      "current": 58.67,
+      "changePct": 3.3833,
+      "change": 1.92,
+      "previousClose": 56.75
     },
     "ASTS": {
-      "current": 25.62,
-      "changePct": 11.2945,
-      "change": 2.6,
-      "previousClose": 23.02
+      "current": 26.55,
+      "changePct": 2.2727,
+      "change": 0.59,
+      "previousClose": 25.96
     },
     "IREN": {
-      "current": 13.5,
-      "changePct": 9.8454,
-      "change": 1.21,
-      "previousClose": 12.29
+      "current": 13.76,
+      "changePct": 4.3215,
+      "change": 0.57,
+      "previousClose": 13.19
     },
     "CRSP": {
-      "current": 41.98,
-      "changePct": 7.5032,
-      "change": 2.93,
-      "previousClose": 39.05
+      "current": 40.98,
+      "changePct": -2.4982,
+      "change": -1.05,
+      "previousClose": 42.03
     },
     "CAVA": {
-      "current": 55.08,
-      "changePct": 0.7131,
-      "change": 0.39,
-      "previousClose": 54.69
+      "current": 57.17,
+      "changePct": 4.5538,
+      "change": 2.49,
+      "previousClose": 54.68
     },
     "MELI": {
-      "current": 1448.05,
-      "changePct": 2.0918,
-      "change": 29.67,
-      "previousClose": 1418.38
+      "current": 1459.62,
+      "changePct": 0.9894,
+      "change": 14.3,
+      "previousClose": 1445.32
     },
     "OKLO": {
-      "current": 19.86,
-      "changePct": 6.7742,
-      "change": 1.26,
-      "previousClose": 18.6
+      "current": 21.46,
+      "changePct": 6.1325,
+      "change": 1.24,
+      "previousClose": 20.22
     }
   },
   "news": {
     "RKLB": [
       {
-        "headline": "Google Quietly Owns 8.7% of This Beaten-Down Space Stock\u2014Why I Can\u2019t Stop Buying Planet Labs",
+        "headline": "Cathie Wood\u2019s Flagship Fund Holds More SpaceX Than Anything but Tesla. The Stock Is Up 9% This Week Ahead of Starship\u2019s Double-Catch Attempt",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=557b5441ade8ccfc6636fd8a782954d6586a7ab30d506e2511d17040a049ec95",
-        "datetime": 1797521821,
-        "summary": "Planet Labs shares keep sliding even as the company lands record contracts and turns cash-flow positive. One author keeps buying every dip, and a deep-pocketed tech giant appears to agree. Does the shrinking backlog change the math?"
+        "url": "https://finnhub.io/api/news?id=b647f2a942973b5203767c72bfe031655fbc508af39c698e01e0a4960c448607",
+        "datetime": 1797605255,
+        "summary": "Starship is about to attempt something SpaceX has never pulled off, and one famous fund manager has already placed a huge bet on the outcome. A missed catch could turn a strong week into a painful one."
       },
       {
-        "headline": "Rocket Lab Rises 4% on Completed $8 Billion Iridium Deal: \u201cA Transformative Moment\u201d",
+        "headline": "SpaceX\u2019s One-Launch-A-Day Target For 2027 May Be Too Ambitious, But Rivals Remain Years Behind, Says TD Cowen",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=0912885239fe3c291f8e49663dcbdd179a8908b01359818755dec212e693beb7",
-        "datetime": 1797521145,
-        "summary": "Key TakeawaysRocket Lab shares rose 4% after it closed its roughly $8 billion purchase of Iridium, a day after selling off on the FCC\u2019s approval. Iridium\u2019s $495 million of 2025 OEBITDA gives Rocket Lab a large, profitable services business overnight."
+        "url": "https://finnhub.io/api/news?id=8b927fec0cd6534752c0fcd1c052c266725d8f5626eec7c18b6fe3847136f9df",
+        "datetime": 1797603155,
+        "summary": "TD Cowen reiterated a \u2018Buy\u2019 rating and $224.00 price target ahead of the planned Starship Flight 16 launch."
       },
       {
-        "headline": "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satellite Constellations",
+        "headline": "3 Stocks Ride on SpaceX's Sunday Launch, and TD Cowen Still Sees 47% Upside",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=f2f4b462598f8f81eea9599f2de8ed31e3aed8d2acd95b1580f4391912932f90",
-        "datetime": 1797516060,
-        "summary": "Rocket Lab Corporation (Nasdaq: RKLB) (\"Rocket Lab\"), a global leader in launch and space systems, today announced it has completed the acquisition of Iridium Communications Inc. (formerly, Nasdaq: IRDM) (\"Iridium\"), a leading provider of global voice, data, aircraft surveillance, and positioning, navigation, and timing (PNT) satellite services."
+        "url": "https://finnhub.io/api/news?id=4114f0560d73129fd97de7f2c6752d5f8ae86b73c8e5b6f046db41895c442835",
+        "datetime": 1797598111,
+        "summary": "TD Cowen keeps a $224 SpaceX target before Starship's second catch try, flags Rocket Lab, and Seaport lifts Tesla to $483."
       },
       {
-        "headline": "ASTS Stock Has Fallen. The Bigger Story May Be Just Beginning",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=1622c54887ec57b0db0a67951d5c3dfd23b58d182764dceb6a47212e43e5a5e8",
-        "datetime": 1797515260,
-        "summary": "AST SpaceMobile's shares have been crushed even as its revenue nearly tripled and its satellites near commercial service. Two rival satellite operators are drawing buyers, and their deals may reveal what the market is missing."
+        "headline": "Rocket Lab's Iridium Takeover Could Nearly Double Revenue \u2014 And Its Stock Price, Analyst Says",
+        "source": "Benzinga",
+        "url": "https://finnhub.io/api/news?id=4f7f8158220b397e825c36ef242615931c8b74d730c88b51a545accbd37acb0e",
+        "datetime": 1797589494,
+        "summary": "Rocket Lab closes its Iridium deal, adding 66 satellites and recurring revenue. Cantor sees the buyout nearly doubling sales."
       },
       {
-        "headline": "Space Stocks\u2019 Mega-Cap Mirage: SpaceX Gains Mask a Broad Pullback as Iridium and Rocket Lab Diverge",
-        "source": "ChartMill",
-        "url": "https://finnhub.io/api/news?id=240c5b8204bf40d834987436cc7d4a0eef76bc765c4e83fb3dc15f32cf96e701",
-        "datetime": 1797512769,
-        "summary": "Space industry stocks show narrow mega-cap strength while average constituents lag; focus on selective satellite connectivity leaders amid broad pullback."
+        "headline": "Jim Cramer: This Health Care Stock Is \u2018Very Speculative\u2019, Prefers Monster Beverage Over Celsius",
+        "source": "Benzinga",
+        "url": "https://finnhub.io/api/news?id=cef32de5d1c887c23c01445ead08c6591eee60579c5b6b8283b177b0616c37aa",
+        "datetime": 1797583283,
+        "summary": "Cramer called Kodiak speculative, favored Starbucks and EPD, preferred Monster over Celsius, cautiously backed Bausch, and warned against Voyager."
       }
     ],
     "ASTS": [
       {
-        "headline": "SpaceX \u201cCan\u2019t Compete Without a Terrestrial Network,\u201d Says Verizon\u2019s CEO. That\u2019s Still Good News for AST SpaceMobile",
+        "headline": "SPCX Outruns PL And RKLB But Can\u2019t Catch ASTS In This Week\u2019s Space Race \u2014 YSS Trails By A Mile",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=170d8bee6477e8e9b9a622b98820209a565c479a4a8794de94600ec6042ac108",
-        "datetime": 1797455432,
-        "summary": "Key TakeawaysVerizon CEO Dan Schulman said on Dec. 7 that SpaceX \u201ccan\u2019t compete without a terrestrial network,\u201d which he says would cost $300 billion to $500 billion to build."
+        "url": "https://finnhub.io/api/news?id=f2775a05c37b94849853bc049c1352298461f46d3a172d4ad6e6fafb80200d3a",
+        "datetime": 1797574254,
+        "summary": "Rocket Lab completed its $8 billion Iridium acquisition months ahead of schedule and secured a $591 million satellite contract."
       },
       {
-        "headline": "A 65-Year-Old Who Bought 1,000 Rocket Lab Shares at $12 Just Watched It Fall 4% a Day After FCC Approval of Its $8 Billion Iridium Deal. Here\u2019s What\u2019s Left of His $45,000 Gain",
+        "headline": "Stock Market Today, Dec. 17: SpaceX Rises as CEO Elon Musk Denies AI Chip Report",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=36e55ce1fd7a7ffd96c1c149578bb0fc844c4fd0a7bc2a203c1ee743dbe550e9",
-        "datetime": 1797453256,
-        "summary": "The FCC just cleared Rocket Lab's biggest deal ever, yet the stock slid instead of soaring. Dilution, arbitrage traders, and a delayed rocket may explain why a long-time holder's windfall suddenly looks shakier than it did a day earlier."
+        "url": "https://finnhub.io/api/news?id=0c74735d4133b08a4aff0aa48eac3671aa8e01b0096150163d49f5c8766d4f25",
+        "datetime": 1797546643,
+        "summary": "Today, Dec. 17, 2026, Musk's denial of an in-house AI chip with Broadcom and a broader AI rally lifted shares."
       },
       {
-        "headline": "AST SpaceMobile and FirstNet\u00ae, Built with AT&T Advance Public Safety Service Readiness with Seamless Voice and Data Handoff Integration",
+        "headline": "AST SpaceMobile Surges 11% After a Public-Safety Satellite Call Milestone on FirstNet. The Stock Is Still Down 65% This Year",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=39f56ff04e510191c48ca3317821c726aa4df042834c5ecdc64ff37d69636483",
-        "datetime": 1797451200,
-        "summary": "MIDLAND, Texas, December 16, 2026--AST SpaceMobile, Inc. (\"AST SpaceMobile\") (NASDAQ: ASTS), the company building the first and only space-based cellular broadband network accessible directly by everyday smartphones, designed for both commercial and government applications, and AT&T (NYSE: T) today announced a major milestone in public safety communications: handoffs of live voice calls and data between the terrestrial FirstNet\u00ae, Built with AT&T network and BlueBird satellite on unmodified, ever"
+        "url": "https://finnhub.io/api/news?id=02578c0c2200d422db66f04e4b5b1d569aff7214e410ec413a2c0c7a76dcec2f",
+        "datetime": 1797537250,
+        "summary": "A live call just hopped from a first responder's phone onto an AST BlueBird satellite and back without a hiccup. Yet the tests still sit on AST's own network, and several hard deadlines could decide whether this rally survives."
       },
       {
-        "headline": "Musk: Starlink \u201cWas Built to Fund\u201d Mars. With Net Adds Slowing, SpaceX Holders Should Watch Where the Cash Goes",
+        "headline": "AST SpaceMobile (ASTS) Achieves FirstNet Satellite To Terrestrial Handoffs",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=79a8c1642096c995c36349ab774a79a50e93c73c63706d296ca64ef4d66e6f5e",
-        "datetime": 1797442584,
-        "summary": "Key TakeawaysStarlink added about 280,000 consumer subscribers in November, down from more than 420,000 in October, according to Bank of America\u2019s tracker. In April 2025, Elon Musk wrote that Starlink was built to fund SpaceX\u2019s multiplanetary goal, and shareholders should believe him."
+        "url": "https://finnhub.io/api/news?id=9e2b32434f4b5dc251fb68ebd24f3001121e4ac6508fe3376ed7e67b2deba3eb",
+        "datetime": 1797530854,
+        "summary": "AST SpaceMobile (NasdaqGS:ASTS) reported live satellite-to-terrestrial voice and data handoffs for the FirstNet public safety network using standard smartphones. The tests used the firm's BlueBird satellites to maintain active calls and data sessions while shifting between space and AT&T's terrestrial FirstNet coverage. The FirstNet integration targets continuous connectivity for first responders in areas where traditional cell towers are unavailable or disrupted. The successful FirstNet..."
       },
       {
-        "headline": "AST SpaceMobile, FirstNet Built With AT&T Advance Public Safety Service Readiness With Seamless Voice And Data Handoff Integration",
-        "source": "Benzinga",
-        "url": "https://finnhub.io/api/news?id=d7d4ff60d7091674ebe9b9730e8989d71d8ded76cdb87b1f2e68a1181612d618",
-        "datetime": 1797436930,
-        "summary": "Seamless handoffs of live voice calls and data on unmodified, everyday smartphones with a FirstNet SIM between space and public safety\u2019s FirstNet networkSeamless voice and data continuity announced for customers on"
+        "headline": "Planet Labs Just Won a New U.S. Navy Contract but Is Down 40% This Year. Can PL Stock Hit $15 by the End of 2027?",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=6bae1c3c834ed4f989bed2025c021f83ab7b8463173bc89c4334cbd0bc6368ae",
+        "datetime": 1797526510,
+        "summary": "Planet Labs keeps landing defense wins, yet its shares have bled all year. A shrinking backlog and heavy cash burn may explain why investors aren't buying the headlines, and what the next earnings report reveals could change the story."
       }
     ],
     "IREN": [
       {
-        "headline": "IREN Stock Climbs After First Managed Kubernetes Cluster Goes Live at Mackenzie",
-        "source": "Benzinga",
-        "url": "https://finnhub.io/api/news?id=920238e742ca5137f7834e873618657fbafef1ac5f1e10dc1a251ab36429eda6",
-        "datetime": 1797499788,
-        "summary": "IREN is rising Thursday after activating its first managed services capacity at its Mackenzie data center and transferring it to a customer."
+        "headline": "US Semiconductor Shares Decline as Micron Revenue Outlook Overshadows First-Quarter Earnings Beat",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=6f23dd124b7b6924a1a3cac98b8965c7b9770c50b90163ace70e1d6c427b4f09",
+        "datetime": 1797598523,
+        "summary": "US semiconductor shares traded lower in pre-market trading on Friday after Micron Technology (NASDAQ:MU) reported quarterly earnings and revenue above analyst expectations, but issued guidance that fell short of some higher market forecasts. Shares of Micron, SanDisk Corporation (NASDAQ:SNDK) and SK hynix (NASDAQ:SKHY) declined more than 5% ahead of the market opening."
       },
       {
-        "headline": "How to Play IREN Stock as Nvidia Warns of Risks to Neocloud Partners",
+        "headline": "IREN Is Targeting 1.2 GW of AI Data Center Capacity by 2027. Here\u2019s the Bull Case",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=81d8191ceab8b06c6e89f4033d62d029a00321e7f70232940092523ec03c6029",
-        "datetime": 1797446337,
-        "summary": "Nvidia\u2019s warning about mounting financing and infrastructure risks for neocloud partners has put IREN\u2019s ambitious AI expansion under the microscope."
+        "url": "https://finnhub.io/api/news?id=ba64edfc0d51c79dc244fbd3d6c0ceb0b0c64e8de5784eb946d5c5a283a6f1ab",
+        "datetime": 1797598071,
+        "summary": "IREN's AI cloud revenue nearly tripled, yet its stock has lost most of its value this year. Between a hefty debt load and billions in unfunded capex, one question decides whether this former crypto miner can stage a comeback."
       },
       {
-        "headline": "Citizens JMP\u2019s $180 Target Says CoreWeave\u2019s 70% Selloff Went Too Far",
+        "headline": "IREN Expands AI Cloud Services Ahead of $4 Billion Revenue Target",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=67747bf7893e65b88f3a281d4fa1141fef16f0d7a3ad4c11c73e4cf2a938208a",
-        "datetime": 1797437263,
-        "summary": "Key TakeawaysCitizens JMP reiterated its Market Outperform rating and $180 target on CoreWeave (CRWV:NASDAQ) on Dec. 15."
+        "url": "https://finnhub.io/api/news?id=468d538a6764d008afa88e0842cb38493d537a585c744262446d6733bc5791fc",
+        "datetime": 1797586714,
+        "summary": "The company's first managed AI deployment in Canada expands its business beyond renting computing hardware."
       },
       {
-        "headline": "Oracle Resold Microsoft\u2019s Returned GPUs at a \u201c12% Premium.\u201d Oracle\u2019s OpenAI Risk Just Got Smaller",
+        "headline": "Applied Digital Just Dropped 19% in a Month Despite a $5.4 Billion Lease. Time to Buy?",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=4237de866d35f9f94890dbe5a4302b8701e271e5e1eb06fa4a2137aca415151f",
-        "datetime": 1797436243,
-        "summary": "Key TakeawaysOracle resold a GPU cluster Microsoft didn\u2019t renew at a 12% premium, before the GPUs were even returned. It also replaced most of the contracts it removed under new U."
+        "url": "https://finnhub.io/api/news?id=d08a5353c76b3b79928659345eecfbc4dc616b7f3fe6dd8f4dfe8c3575f0829e",
+        "datetime": 1797585842,
+        "summary": "Key TakeawaysApplied Digital fell 19% in the past month as funding fears hit AI data center stocks, even after it signed an 18-year hyperscaler lease worth about $5. 4 billion."
       },
       {
-        "headline": "BC-Most Active Stocks",
+        "headline": "German semiconductor stocks fall after Micron\u2019s post-earnings slump",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=7f6d96d352566a5b58b9274f81b978c0b80e0674065cc2ac855c0d234e84c540",
-        "datetime": 1797435023,
-        "summary": "NEW YORK (AP) \u2014 prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change  Olb Group Inc."
+        "url": "https://finnhub.io/api/news?id=59a58f4615d94469d5659af8e2b05048cfeacfb298d3e8767ea23889cd1ced40",
+        "datetime": 1797581635,
+        "summary": "Investing.com -- German semiconductor stocks fell in early Frankfurt trading on Friday after U.S. peer Micron Technology tumbled following its quarterly report, weighing on chip names in a volatile AI trade where expectations are running high."
       }
     ],
     "CRSP": [
+      {
+        "headline": "Cathie Wood Spent Nearly $7 Million on 2 Gene-Editing Stocks in a Single Day. Here's the One I'd Buy",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=43724aab1cf9053d2a44ca16964c10a54c655aed4b31e8ce65608be9d6a358dc",
+        "datetime": 1797546902,
+        "summary": "One of these stocks looks a lot less risky than the other."
+      },
       {
         "headline": "Intellia Wants To Be A Major Player In Gene Editing. Why The Biotech's CEO Is Optimistic.",
         "source": "Yahoo",
@@ -184,13 +191,6 @@
         "url": "https://finnhub.io/api/news?id=31fef8b2d9ae48e99b797ec88b97880543318291e61c5ba633fc9e8ef2a09b0f",
         "datetime": 1797338210,
         "summary": "Key TakeawaysCathie Wood\u2019s ARK Invest bought 333,808 shares of CRISPR Therapeutics on Dec. 14, worth about $13 million at that day\u2019s close, all in its ARK Innovation ETF."
-      },
-      {
-        "headline": "Cathie Wood\u2019s ARK Invest Trims NVDA Stock For Second Week, Doubles Down On This Gene-Editing Company",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=67641a4962ef06691bd79023fffc29905d4525d3ed2715b4f100c8b02d4878bd",
-        "datetime": 1797305104,
-        "summary": "ARK Investment Management sold 42,518 Nvidia shares worth $5.3 million, while buying 333,808 shares in Crispr Therapeutics AG worth $13.2 million on Monday."
       }
     ],
     "CAVA": [
@@ -200,6 +200,13 @@
         "url": "https://finnhub.io/api/news?id=b54ab9e2524d3ab07e65488e36a4d660947f471af488ed94cd704d5f76f32c24",
         "datetime": 1797519399,
         "summary": "AMD, Under Armour downgraded: Wall Street's top analyst calls"
+      },
+      {
+        "headline": "Piper Sandler Initiates Coverage On Cava Group with Overweight Rating, Announces Price Target of $78",
+        "source": "Benzinga",
+        "url": "https://finnhub.io/api/news?id=d624b04ddf56cf69e22beffe4741cff45189c74d79e195a84eba25d3790ce4b4",
+        "datetime": 1797514692,
+        "summary": "Piper Sandler  analyst Jake Bartlett   initiates coverage on Cava Group (NYSE:CAVA) with a Overweight rating and announces Price Target of $78."
       },
       {
         "headline": "Chipotle Just Dropped 13% in a Week on a Grill Backlash. Is It Time to Sell, or Load Up?",
@@ -221,87 +228,80 @@
         "url": "https://finnhub.io/api/news?id=31a9a8899a40ade0f2331b6fa16adb70f7e332812f00896f815e74cdf54624ba",
         "datetime": 1797408662,
         "summary": "CAVA Group has delivered a 36.7% gain over the past three years, even with recent weakness, which puts fresh attention on whether the current share price lines up with the cash this business can generate. With the stock now around US$55.99 after a softer few weeks, investors are increasingly asking how the cash flow story compares with the growth narrative. CAVA Group\u2019s 36.7% return over three years puts meaningful expectations into the share price, so the key issue is whether cash..."
-      },
-      {
-        "headline": "CAVA Group (CAVA) Expands And Refreshes Its Menu, Is The Valuation Already Rich?",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=c9f534f9a4abbb1b1d5459b22a669892bd636681947af59b2e6726c056d302f9",
-        "datetime": 1797390753,
-        "summary": "CAVA Group (CAVA) has been busy, bringing back fan favorite winter menu items and launching a new digital only Glazed Salmon + Rice bowl while also opening its first Nevada restaurant. Recent excitement around CAVA Group\u2019s winter menu and steady restaurant rollout has not prevented some cooling in the shares, with the stock down 8.77% over the past week and 3.85% over 30 days on a share price basis. This is even as the 90 day share price return of 12.52% and 3 year total shareholder return of..."
       }
     ],
     "MELI": [
+      {
+        "headline": "MercadoLibre Is Down More Than 35% From Its High. History Says This Is When to Buy.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=b9910f5d35784492abc91e1cb40552e826ed5a3c877a3351e4b22e0c4a79dd5b",
+        "datetime": 1797598561,
+        "summary": "Heavy spending has squeezed MercadoLibre\u2019s margins before, and the payoff came later."
+      },
+      {
+        "headline": "2 Unstoppable Growth Stocks to Buy in December's Market Sell-Off",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=e8de3898cc2652cbf3121591d8eda19079d5b869dfe0c824c3ca72976ed0183d",
+        "datetime": 1797589321,
+        "summary": "Two industry leaders have watched their stocks collapse this year even as their businesses keep growing."
+      },
+      {
+        "headline": "MercadoLibre vs. Target: Which Stock Is a Better Buy for 2027?",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=1a37994ebe3c004743343b0cd1025afb4b638d4b89216144d987b5b3b544f239",
+        "datetime": 1797531505,
+        "summary": "Can MercadoLibre's fintech-fueled growth in Latin America outpace Target's omnichannel stability in the U.S. over the next few years?"
+      },
+      {
+        "headline": "Michael Burry Shares the Warren Buffett Letters That Shaped His Early Career: \u2018Keys to Camelot\u2019",
+        "source": "Benzinga",
+        "url": "https://finnhub.io/api/news?id=365dc5df9e96fbc932606404f94721b7de793561f5500f4ee665a270489e38ee",
+        "datetime": 1797518598,
+        "summary": "Michael Burry shares a Warren Buffett reading list, his Scion letters, dot-com lessons, and urges investors to study market history."
+      },
       {
         "headline": "Prediction: $10,000 in MercadoLibre Stock Will Be Worth This Much in 2031",
         "source": "Yahoo",
         "url": "https://finnhub.io/api/news?id=8c3328bbbc25c8701447e0c0e4fff3006eae5b0cb4b09eb1bc0fc2b159e95651",
         "datetime": 1797512521,
         "summary": "The stock is down 28% this year, but there are compelling reasons to believe that will change."
-      },
-      {
-        "headline": "Latest News In E-Commerce - Revolutionizing Shopping With User-Centric E-Commerce Evolution",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=b776fc062d160cf06d6abba892d22aee0fbf2200c70fd4bd17b5562052d18d74",
-        "datetime": 1797511037,
-        "summary": "Jelly, co-founded by Erik Swan, offers a new model for e-commerce by focusing on individual users' tastes rather than products. This innovative approach counters the complexity and ad-driven nature of current online shopping methods by using a technology called TasteOS, which maps individual preferences to facilitate product discovery. The platform, launched with the goal of making shopping more enjoyable, operates without ads or trading personal data, allowing for a merit-based discovery..."
-      },
-      {
-        "headline": "Buy MercadoLibre While The Market Is Distracted By AI",
-        "source": "SeekingAlpha",
-        "url": "https://finnhub.io/api/news?id=af4c9ff8b63d53cf789f3a7463fd013c4121fa5e1047e91838a42c13d4525a4e",
-        "datetime": 1797479586,
-        "summary": "The bull case for MercadoLibre (MELI) stock: ad growth and lower Brazilian shipping costs support expansion, while credit growth may delay margin recovery."
-      },
-      {
-        "headline": "MercadoLibre: Margin Pressure Today, Widening Moat Tomorrow",
-        "source": "SeekingAlpha",
-        "url": "https://finnhub.io/api/news?id=882df0cd66d4700c383195fbaaa6e9cf39c2ccb5fcdd9f9a98bb90cc18022156",
-        "datetime": 1797471985,
-        "summary": ""
-      },
-      {
-        "headline": "Coupang vs. MercadoLibre: Which International Consumer Stock Is a Better Buy for 2027?",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=05998c8c195d808f47b152fa0b17f89e108cbbde9854c65b9230f5e5a7eca8a8",
-        "datetime": 1797356161,
-        "summary": "Two e-commerce rivals, one built on its own delivery network in Korea and Taiwan, the other on a fintech arm spanning 18 countries, offer very different paths for investors."
       }
     ],
     "OKLO": [
       {
-        "headline": "Oklo And Lightbridge Expand MOU To Explore Opportunities Across Nuclear Fuel Supply, Recycling, And Isotope Production",
-        "source": "Benzinga",
-        "url": "https://finnhub.io/api/news?id=cdd59c078ebe0f745c6f8e0f870d90340974b48e1739bf771493b9a27b9615a0",
-        "datetime": 1797496275,
-        "summary": "The expanded collaboration identifies a potential customer from Oklo\u2019s planned fuel recycling and deconversion businesses and focuses on three primary areas:Uranium supply: Evaluating two potential sources of uranium"
+        "headline": "OKLO Stock Clocks Best Day In More Than A Month On Expanded Collaboration With Lightbridge: Retail Flags \u2018Bull Trap\u2019 Concerns",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=0938499cf14f6411add84f9b5556e3b24d9229d0dabad52797a97b7468478be3",
+        "datetime": 1797578772,
+        "summary": "Oklo said on Thursday that it had advanced its Memorandum of Understanding with nuclear fuel technology company Lightbridge to explore opportunities across nuclear fuel supply, recycling, and isotope production."
       },
       {
-        "headline": "Oklo Is Down 74% This Year, and Rothschild Now Rates It a Sell With a $12 Target. What Will It Take to Get OKLO Stock Back to $23?",
+        "headline": "Oklo (OKLO) Stock Fair Value Falls As Analysts Rework Growth And Execution Risk",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=71edaa967a0ce43182e48d81513c16e8ec415cd6b7481a1a5e6db8fc530b3e97",
-        "datetime": 1797453525,
-        "summary": "A Wall Street bear says Oklo must bankroll its own reactors before selling a single watt, and shareholders carry the bill. Three milestones in Idaho and Ohio could decide whether the battered nuclear stock fights back."
+        "url": "https://finnhub.io/api/news?id=042fa1a8eced8188e454790a1b8c66263e106fdd809cf9a25ee6cb5daa681a75",
+        "datetime": 1797567731,
+        "summary": "Oklo\u2019s updated fair value estimate has been reset from US$55.43 to US$46.78, which points to a more cautious central view of the stock\u2019s potential. Analysts are split between those who see long term upside as Oklo advances projects like Aurora and Groves and those who worry about funding needs, timelines, and sentiment toward long duration growth stocks, which shows up in the wide range of price targets. As you read on, you will see how this evolving analyst narrative can help frame your own..."
       },
       {
-        "headline": "Rothschild\u2019s Fred Hill Rates NuScale a Sell With a $1.60 Target, Even Though He Says Small Reactors \u2018Could Be the Answer.\u2019 The Stock Is Down 81% This Year",
+        "headline": "Sector Update: Energy Stocks Gain Late Afternoon",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=cd834a79bfd60a3298e426c1d30a8832bf93f430550492db84857c9dc65eac2e",
-        "datetime": 1797452269,
-        "summary": "One analyst thinks small modular reactors could power the future, yet he still wants nothing to do with the sector's best-known name. The reason traces back to a partner whose deals remain unsigned and a company that keeps diluting shareholders."
+        "url": "https://finnhub.io/api/news?id=9a6fa46bdbe283fcd693c7d342156ec0184b2887e473d8ea57a6288be529c0a8",
+        "datetime": 1797541181,
+        "summary": "Energy stocks were higher late Thursday afternoon, with the NYSE Energy Sector Index rising 2.7% and"
       },
       {
-        "headline": "Small Nuclear Reactors Were Supposed to Solve AI\u2019s Energy Crisis. The Numbers Aren\u2019t Adding Up.",
+        "headline": "On This Day in 1938, Otto Hahn Split the Uranium Atom and Released 100 Million Times the Energy of Burning Carbon, but the Stocks Built on That Discovery Are Down as Much as 81% in 2026.",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=ef76609f5a1e027121e86777fc8b18f335f5e518a00a738d0ef43f51cabc647e",
-        "datetime": 1797451891,
-        "summary": "Wall Street crowned small reactors the answer to AI's power hunger, then the stocks collapsed. A scrapped $7 billion deal, nonbinding megawatts, and one quiet competitor reveal who actually gets paid while the nuclear dream waits."
+        "url": "https://finnhub.io/api/news?id=8d3ea6e66025a885b7532f8feccc7bd2fd64f6f9f6d6f2f5ab0091796076b08b",
+        "datetime": 1797533564,
+        "summary": "Hahn's chemistry kept producing barium where uranium should have been, and the physics behind that shock still powers the grid. Eighty-eight years later, investors holding the companies built on it face a very different kind of surprise."
       },
       {
-        "headline": "Oklo Is Down 90% From Its High. Here's What Happened to Stocks After Past 90% Drops.",
+        "headline": "Oklo Soars 6% on Expanded Lightbridge Fuel Pact as AI Rally Lifts Nuclear Stocks",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=ffcd60bfd969534e7ec2e85f44a6c7c678d260bdbcb4c69c9100e1b43d4deb1a",
-        "datetime": 1797446101,
-        "summary": "The next-gen nuclear reactor maker could stay below its all-time high for years."
+        "url": "https://finnhub.io/api/news?id=ab71ea06ca7df2b4c6c77586c9ddbbe43d008dec2792cf1969dba195bb72185a",
+        "datetime": 1797528946,
+        "summary": "Key TakeawaysOklo shares jumped 6% after it expanded its nonbinding fuel agreement with Lightbridge, as an AI rally lifted Arm Holdings. The deal names Lightbridge as a potential customer for uranium from Oklo\u2019s planned recycling and deconversion plants, but it commits neither company to anything."
       }
     ]
   }
