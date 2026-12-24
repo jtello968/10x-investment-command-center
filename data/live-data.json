@@ -1,64 +1,115 @@
 {
-  "generatedAt": "2026-12-23T19:35:43.707833+00:00",
+  "generatedAt": "2026-12-24T19:30:54.436189+00:00",
   "quotes": {
     "RKLB": {
-      "current": 57.05,
-      "changePct": 1.4403,
-      "change": 0.81,
-      "previousClose": 56.24
+      "current": 56.46,
+      "changePct": -1.6291,
+      "change": -0.935,
+      "previousClose": 57.395
     },
     "ASTS": {
-      "current": 28.66,
-      "changePct": -4.8473,
-      "change": -1.46,
-      "previousClose": 30.12
+      "current": 27.85,
+      "changePct": -2.486,
+      "change": -0.71,
+      "previousClose": 28.56
     },
     "IREN": {
-      "current": 12.51,
-      "changePct": 1.3776,
-      "change": 0.17,
-      "previousClose": 12.34
+      "current": 13.76,
+      "changePct": 8.7747,
+      "change": 1.11,
+      "previousClose": 12.65
     },
     "CRSP": {
-      "current": 39.69,
-      "changePct": 1.1468,
-      "change": 0.45,
-      "previousClose": 39.24
+      "current": 40.23,
+      "changePct": 0.6505,
+      "change": 0.26,
+      "previousClose": 39.97
     },
     "CAVA": {
-      "current": 55.29,
-      "changePct": 1.9734,
-      "change": 1.07,
-      "previousClose": 54.22
+      "current": 54.39,
+      "changePct": -2.875,
+      "change": -1.61,
+      "previousClose": 56
     },
     "MELI": {
-      "current": 1514.09,
-      "changePct": 0.344,
-      "change": 5.19,
-      "previousClose": 1508.9
+      "current": 1529.84,
+      "changePct": 0.8225,
+      "change": 12.48,
+      "previousClose": 1517.36
     },
     "OKLO": {
-      "current": 20.45,
-      "changePct": 0.2943,
-      "change": 0.06,
-      "previousClose": 20.39
+      "current": 20.73,
+      "changePct": 1.2207,
+      "change": 0.25,
+      "previousClose": 20.48
     }
   },
   "news": {
     "RKLB": [
       {
-        "headline": "BWX Technologies vs. Rocket Lab: Which Defense Stock Is a Better Buy for 2027?",
+        "headline": "Own Rocket Lab? It Doesn't Trade Like Lockheed",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=9f65d34d699ba86026b30b966a1d0589b79d9ee88f006555d8f2ffc7f1ded277",
-        "datetime": 1798048141,
-        "summary": "BWX Technologies pairs a steady government nuclear business with about $375 million in net income over the past year, while Rocket Lab's revenue grew approximately 59%."
+        "url": "https://finnhub.io/api/news?id=02ca5277b3ea43051062a2fe17f712525a30677b55d73338be22477ee926a79a",
+        "datetime": 1798131906,
+        "summary": "So far, Rocket Lab stock has not gained from SpaceX coming to market. Since SpaceX's first close on June 12, Rocket Lab has lost about 44% while SpaceX has slipped about 4%. Rocket Lab doesn't trade as a shadow of SpaceX either. It moves with two other small space companies, Planet Labs and Redwire, so if you own Rocket Lab, you hold a bet on that whole group. That showed again on Tuesday, December 22, when Rocket Lab fell 8% and its two small space peers fell almost as far."
       },
       {
-        "headline": "Tesla, SpaceX, and Rocket Lab Heading Into 2027: Here's the Price Where I'd Buy Each One.",
+        "headline": "What Would A Short Seller Say About Rocket Lab?",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=de436a2919a74fd458caab0e58ab9cd8d17d917a8804bd789f4364477e794e08",
-        "datetime": 1798048141,
-        "summary": "Investors weren't happy with Tesla, Space Exploration Technologies, or Rocket Lab stocks for most of 2026 -- but they're warming to the idea."
+        "url": "https://finnhub.io/api/news?id=bf457ba4d91d9c5cf68f62efc5939ac9459526857207ab22dce4dbedb14d09bc",
+        "datetime": 1798125927,
+        "summary": "If you own Rocket Lab, the past three months have given you reason to worry. The stock lost about 22% while the S&P 500 slipped 4%, even after a rebound of about 16% over the past month."
+      },
+      {
+        "headline": "Rocket Lab: Bail Out Before Impact",
+        "source": "SeekingAlpha",
+        "url": "https://finnhub.io/api/news?id=16b88666df36d663e4c84e696577b71a749c03a7473f750cbfce0005a0629a1e",
+        "datetime": 1798115777,
+        "summary": "Rocket Lab Corporation remains a Sell, as Iridium\u00e2\u0080\u0099s acquisition has weakened the balance sheet, while Neutron lacks a launch date."
+      },
+      {
+        "headline": "Rocket Lab Is Down 26% in a Year. What Will It Take to Get RKLB Stock Back to $75?",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=21b3f8df94c71e718ff232230faff0574fc119547a3fc39b242aeed2231cc0df",
+        "datetime": 1798114655,
+        "summary": "Key TakeawaysRocket Lab is down 26% in a year. Over that time it sold stock to buy Iridium, delayed Neutron to 2027 and fell with AST SpaceMobile in November\u2019s space selloffs."
+      },
+      {
+        "headline": "Rocket Lab's Backlog Has Never Been Bigger, and Its Stock Is Down More Than 60%. Here's What Has to Happen for the Two to Meet.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=f589a2fdb04f3ade293bf1b60c1553cf9ccc01b0466082926fc4a8ac96d10243",
+        "datetime": 1798112521,
+        "summary": "A record backlog and a steep stock decline tell two very different stories about Rocket Lab. Here's what investors need to know."
+      }
+    ],
+    "ASTS": [
+      {
+        "headline": "AST SpaceMobile: The Deal I Was Waiting For",
+        "source": "SeekingAlpha",
+        "url": "https://finnhub.io/api/news?id=c25b7d74bbc3df35445d042e9fdf401f5391f5c324ba079f8b8d1b614dafb4eb",
+        "datetime": 1798109314,
+        "summary": "The bull case for AST SpaceMobile: spectrum pooling could cut costs; 50 million subscribers at $2 monthly could yield $1.2 billion annually."
+      },
+      {
+        "headline": "Can AST SpaceMobile (ASTS) Turn a Carrier Venture Into Revenue?",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=5e171b37713064c86d732b57f8ced9345abff27a6a1b5512fac1a035741bd9bf",
+        "datetime": 1798056947,
+        "summary": "We just published a list of the 10 Next Generation Stocks to Buy According to Hedge Funds and AST SpaceMobile (NASDAQ:ASTS) ranked 7th on this list. Next generation stocks are bets on technology that is still early in its commercial life. They are companies building things like artificial intelligence, quantum computers, space systems and the [\u2026]"
+      },
+      {
+        "headline": "AST SpaceMobile Gets a Stronger Signal From America's Big 3 Carriers",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=c230f45648c92ec0409748708043b1fd7408336979bbc7adea1b0622d5bab201",
+        "datetime": 1798054500,
+        "summary": "AST SpaceMobile stock rallied after AT&T, Verizon, and T-Mobile named it their joint venture's first D2D satellite partner, though dilution, debt, and competition from Amazon and SpaceX remain risks."
+      },
+      {
+        "headline": "Elon Musk Gifted $1.5 Billion of SpaceX Stock for Trump Accounts. Today SPCX Is Gaining 5%. Here\u2019s What the Gift Means for Shareholders",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=73976e657f0b275bba34986ea580fa1db8428639f46bd6b88cc46b14f967b672",
+        "datetime": 1798052039,
+        "summary": "Musk just handed a mountain of SpaceX shares to American kids, yet his own stake barely noticed. The real story is what this move could change for the stock's trading, and why retirement savers should think twice before piling in."
       },
       {
         "headline": "Starship Could Fly \u201cMore Than 40\u201d Times in 2027, per Sequoia\u2019s Shaun Maguire. That Would Supercharge Starlink\u2019s Bandwidth",
@@ -66,97 +117,53 @@
         "url": "https://finnhub.io/api/news?id=a0d3640d84f1d6bf4022b37c928ccfa2c7b27a4e3d3c65440e964f33746d5fb6",
         "datetime": 1798043785,
         "summary": "Key TakeawaysOn Monday, SpaceX\u2019s Starship Flight 16 deployed 24 Starlink V3 satellites, which Starlink says add up to 24 terabits of capacity. Sequoia partner Shaun Maguire now expects more than 40 Starship flights in 2027, and Elon Musk sees about 100 terabits a flight in 2028."
-      },
-      {
-        "headline": "Sell Rocket Lab For Taxes Or Wait For January?",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=6a5bcee55b9e9bef2608dcc4ea84a516e5ee6048ca777008b33cb20b0075176e",
-        "datetime": 1798038603,
-        "summary": "If you own Rocket Lab, Tuesday's fall of about 8% came at the end of a hard year, leaving the stock about a fifth below where it ended 2025. Selling a losing stock before the year ends can lower that year's tax bill, so it's fair to ask whether Rocket Lab bounces back in January once that window closes. In our price record for Rocket Lab and four smaller space stocks, January gains were common, but nearly as common in years the stocks were up, so the calendar alone is a weak reason to hold on or"
-      },
-      {
-        "headline": "\u2018The Landlord of the AI Buildout,\u2019 Says Dan Ives of SpaceX. SPCX Has Surged 20% in a Month, and Starship\u2019s First Full Recovery Drove His Target Up to $250",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=5831912dece1a8ac0d9a899fc644544b580539ff50f0b6a0fa73c639f1e63c44",
-        "datetime": 1798037618,
-        "summary": "Starship just caught both stages, yet Morgan Stanley warns the rocket may take a back seat to something else driving SpaceX's valuation. Which business really moves the stock, and why does one Wall Street bull call the company a landlord?"
-      }
-    ],
-    "ASTS": [
-      {
-        "headline": "The Space Economy Is Expanding. This Small Company Could Have a Big Opportunity",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=9f85571d9dfaf9733e450284102a49cc4c73c1af94117f3cb693547cfda44f31",
-        "datetime": 1798030034,
-        "summary": "Rocket Lab posted record backlog and surging revenue, yet its next big rocket just slipped again. Bulls and bears both have a case, and one launch could decide which side wins. Here is how our analysts weigh the risk."
-      },
-      {
-        "headline": "Not SpaceX. Not Rocket Lab. The Space Stock I'd Buy With $1,000 Right Now.",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=8757b5bc84a8068b9ea5fbb60d401f626d486b2b291cec03dbb5e32a40a6834f",
-        "datetime": 1798019403,
-        "summary": "BlackSky is a stealth value stock in space -- and it's due to turn profitable in under two years."
-      },
-      {
-        "headline": "RKLB, ASTS, LUNR, PL Slide Overnight As Tech Selloff Hits Space Stocks \u2014 Rocket Lab Takes Step Toward \u2018Gas Stations\u2019 In Space",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=4fe5cf1524b7e7338f25655bd72dc6945242eb0849d46b97dd728feeb99d7131",
-        "datetime": 1798010409,
-        "summary": "The nine-month LOXSAT experiment could pave the way for an orbital refueling station by 2030."
-      },
-      {
-        "headline": "Stock Market Today, Dec. 22: SpaceX Falls as Tech Stocks Sell Off Amid Starship's Historic Return",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=8a2d84dbc1926460757ca2f603fe5dad11424ea797a088a92df7efda5091e466",
-        "datetime": 1797981434,
-        "summary": "On Dec. 22, 2026, shares of the space giant slipped alongside a broader tech sell-off as it completed a landmark Starship mission."
-      },
-      {
-        "headline": "Is AST SpaceMobile Stock A Buy At $33?",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=e1eac839bc3535397e3579bd61f3dbf0174fd87769308623b3fb92db9ab24dcb",
-        "datetime": 1797971405,
-        "summary": "If you own AST SpaceMobile, Monday finally brought good news. A joint venture formed by AT&T, Verizon Communications and T-Mobile US named AST its first satellite partner, and the stock jumped about 17% that day. But whether the shares are worth buying at about $33 still comes down to something the announcement doesn't change. AST spends far more cash than it brings in, and so far its owners have carried that gap as the company borrowed money and sold new shares."
       }
     ],
     "IREN": [
       {
-        "headline": "IREN Stock Has Crashed 67% in 2026 Despite $20 Billion AI Backlog: Can 2027 Bring a Comeback?",
+        "headline": "What's Going On With Applied Digital Stock Thursday?",
         "source": "Benzinga",
-        "url": "https://finnhub.io/api/news?id=d98572d94a9ad0def622c194595f162828de2ffa50f1d5a596337a1554deede8",
-        "datetime": 1798012395,
-        "summary": "IREN shares plunged 67% in 2026 as analysts cut targets, citing delayed AI growth, financing and execution risks despite a $4B ARR goal."
+        "url": "https://finnhub.io/api/news?id=d14cef900e799aed3509d296239222979778bc09108e601f7aa798372aa3b0d8",
+        "datetime": 1798094943,
+        "summary": "Applied Digital (APLD) stock slips premarket after Wednesday&#39;s 8% rally. Investors now look ahead to Q2 earnings on Jan. 7."
       },
       {
-        "headline": "Nebius Falls 7% Despite Landing a $778 Million AI Computing Deal With Israel as Chip Curbs Rattle AI Infrastructure Stocks",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=092ab2bca94959c2066a8fd18f43ba3910aeac456ed67ab4c5f8f231631b70ab",
-        "datetime": 1797962245,
-        "summary": "Israel just committed nearly $778 million to Nebius for GPU capacity, yet investors still headed for the exits. A chip export bill racing toward the White House may explain why one rule could reshape the whole GPU rental business."
+        "headline": "IREN: AI Revenue Is Scaling, But Cash Flow Is The Real Test (Rating Downgrade)",
+        "source": "SeekingAlpha",
+        "url": "https://finnhub.io/api/news?id=56c17d814966de1a7e331f5cf2cb9609d1d788cb7047fae5d541eda92d98d477",
+        "datetime": 1798094459,
+        "summary": "IREN's 86% AI Cloud gross margin excludes depreciation and corporate costs; $6 billion of its $15 billion FY2027 expansion funding is unidentified."
       },
       {
-        "headline": "IREN Sinks 10% as Chip Bill Targets GPU Rentals: China Warns U.S. Is \u201cHurting Itself\u201d",
+        "headline": "Is First AI Cloud Launch Altering The Investment Case For IREN (IREN)?",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=22bd12b7a31e78e4ec58c0680c99d5aa84bcb8a190b937850adf4b9aebab71ae",
-        "datetime": 1797961715,
-        "summary": "Key TakeawaysIREN fell 10% today after the House sent President Trump a chip bill that would license remote GPU rentals to users in China and other restricted markets. IREN\u2019s biggest renters are Microsoft and Nvidia, so this looks like a selloff by association."
+        "url": "https://finnhub.io/api/news?id=3ec7a060f860f1f55d70ee2aafd3d35720497d5694df1ba5abc845460ca1105f",
+        "datetime": 1798067736,
+        "summary": "IREN has brought its first managed AI Cloud services online at the Mackenzie campus, handing a Kubernetes-based NVIDIA B300 deployment to a customer and using its k0rdent AI control plane to run the managed environment. The same software stack is intended to be reused across sites, including four Texas data center projects with 3.2 GW of approved Base Load power, which could shape how IREN turns its large AI backlog into operating capacity. We will now look at how IREN's first managed AI..."
       },
       {
-        "headline": "How to Play IREN Stock on Its Managed-Services Win",
+        "headline": "IREN (IREN) Dropped, What Is Behind Its Latest Update?",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=8019293b68f4f583a0538a7d5a0c885d9a40e5d3434ea49be7f0c3c27c77b93b",
-        "datetime": 1797957937,
-        "summary": "A first managed-services win is giving IREN stock fresh momentum as investors assess whether its AI Cloud transition can unlock a higher-value, recurring-revenue business."
+        "url": "https://finnhub.io/api/news?id=b290b57e0d5a1e8e25349e72b0f3b6a96862c5edb10cb2bd19da4cc3b291b5f0",
+        "datetime": 1798063778,
+        "summary": "IREN (NasdaqGS:IREN) just brought its first managed services capacity online at the Mackenzie data center in British Columbia, handing a live AI Cloud environment to a customer using NVIDIA B300 GPUs. IREN\u2019s first managed services handover lands at a tricky moment for the stock, with the share price down 71.1% year to date and the 1 year total shareholder return declining 70.7%, even though the 3 year total shareholder return is positive at 40.4%, so recent AI headlines and regulatory..."
       },
       {
-        "headline": "BC-Most Active Stocks",
+        "headline": "Wall Street Sees 339% Upside for IREN Despite Funding Risks",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=72c7c3355bdfea653b62f6fdc0ae0d31a82b16a362b3dc7e1b7d3d248267bd1a",
-        "datetime": 1797953418,
-        "summary": "NEW YORK (AP) \u2014 prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change  NewGen Global Ltd."
+        "url": "https://finnhub.io/api/news?id=0368d41227775563ddc024c31f21bde626263c5615770f6fb092b4d204eb66d2",
+        "datetime": 1798058333,
+        "summary": "A $20.3 billion AI backlog keeps analysts bullish."
       }
     ],
     "CRSP": [
+      {
+        "headline": "Investors Heavily Search CRISPR Therapeutics AG (CRSP): Here is What You Need to Know",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=a0da1372437ab395a0a0851f74a408d47fce04d94e98ad99fc713ff1ff4c96a1",
+        "datetime": 1798030803,
+        "summary": "CRISPR Therapeutics (CRSP) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock."
+      },
       {
         "headline": "CRISPR Therapeutics AG (CRSP) Falls More Steeply Than Broader Market: What Investors Need to Know",
         "source": "Yahoo",
@@ -184,16 +191,16 @@
         "url": "https://finnhub.io/api/news?id=e988e8995a28d30561e506ef440b04eb3435b8e4de7325b71be0df030bb15675",
         "datetime": 1797603540,
         "summary": "WGS, ADPT and RXRX offer exposure to genomics as advances in diagnostics, immune medicine and AI reshape drug discovery and personalized care."
-      },
-      {
-        "headline": "Cathie Wood Spent Nearly $7 Million on 2 Gene-Editing Stocks in a Single Day. Here's the One I'd Buy",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=43724aab1cf9053d2a44ca16964c10a54c655aed4b31e8ce65608be9d6a358dc",
-        "datetime": 1797546902,
-        "summary": "One of these stocks looks a lot less risky than the other."
       }
     ],
     "CAVA": [
+      {
+        "headline": "Cava vs. Sweetgreen: $14 Burrito Bowls vs. Salad Math\u2014Who Actually Survives Main Street?",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=9bd0d03425deb6a365b2d93e02823d1dbc585ee597e919eb265c96908ea4868b",
+        "datetime": 1798119094,
+        "summary": "One outbreak hit two fresh-food darlings, yet their quarters split in opposite directions. As one chain doubles down on new dining rooms and the other rebuilds its kitchens, a pricey stock and a surging rival complicate the choice."
+      },
       {
         "headline": "CAVA vs. Chipotle Mexican Grill: CAVA Stock Is Growing Fast, but Is Chipotle the Better Buy for 2027?",
         "source": "Yahoo",
@@ -221,53 +228,60 @@
         "url": "https://finnhub.io/api/news?id=b54ab9e2524d3ab07e65488e36a4d660947f471af488ed94cd704d5f76f32c24",
         "datetime": 1797519399,
         "summary": "AMD, Under Armour downgraded: Wall Street's top analyst calls"
-      },
-      {
-        "headline": "Piper Sandler Initiates Coverage On Cava Group with Overweight Rating, Announces Price Target of $78",
-        "source": "Benzinga",
-        "url": "https://finnhub.io/api/news?id=d624b04ddf56cf69e22beffe4741cff45189c74d79e195a84eba25d3790ce4b4",
-        "datetime": 1797514692,
-        "summary": "Piper Sandler  analyst Jake Bartlett   initiates coverage on Cava Group (NYSE:CAVA) with a Overweight rating and announces Price Target of $78."
       }
     ],
     "MELI": [
+      {
+        "headline": "Is Now the Time to Buy MercadoLibre Stock?",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=ca069c2b20cf5c839a8dda657840b38fd56e2816569a0874a69264421424c7c2",
+        "datetime": 1798134362,
+        "summary": "The Latin American e-commerce and fintech giant is down 36% from its peak."
+      },
+      {
+        "headline": "$10,000 in Amazon Stock vs. $10,000 in MELI: Which Could Be Worth More by 2030?",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=f3ce26886b6294e8dc8c76b2b8365b295d29e244027f34b190bb544f0d59c369",
+        "datetime": 1798126417,
+        "summary": "One stock is a cloud-and-AI behemoth burning cash on data centers. The other is a Latin American fintech trading far below where it started the year. A forecast model sees only one of them winning every scenario through the end of the decade."
+      },
+      {
+        "headline": "E-Commerce Update - Digital Transformation Reshapes the Global Retail Landscape",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=c624a15229eb8ec5ace35fc9e1912d9cca02ea90cef6c37d9c3d29c3cf99dcce",
+        "datetime": 1798115844,
+        "summary": "The global retail industry is experiencing significant transformation as digital technologies and omnichannel strategies shape new consumer trends. E-commerce is becoming an integral part of the shopping experience, with mobile phones, online payments, and personalized services changing the way consumers discover and purchase products. Retailers are responding by investing in AI, data analytics, and flexible distribution models to meet evolving consumer expectations for convenience, speed,..."
+      },
+      {
+        "headline": "GameStop vs. MercadoLibre: Which Stock Is a Better Buy for 2027?",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=552d2dab8520848327e35304023ac90b8a3774b715ca5f78d66fa9a60a55cdb1",
+        "datetime": 1798060802,
+        "summary": "GameStop's net margin was about 24% on $3.5 billion in revenue, while MercadoLibre's revenue grew about 47% to $38.5 billion."
+      },
       {
         "headline": "Loan Book Risks Might Change The Case For Investing In MercadoLibre Stock (MELI)",
         "source": "Yahoo",
         "url": "https://finnhub.io/api/news?id=2f19d7eb58f29d7a877c585d6495b9ae42aebf6f9687520e48a85c61b52664f0",
         "datetime": 1798045911,
         "summary": "MercadoLibre is working through mixed realities, with Mercado Pago reaching 92.9 million monthly users and marketplace logistics and loyalty perks expanding, while investors scrutinize rising credit costs, Brazil tax changes, and tougher Amazon competition. The most material thread is MercadoLibre\u2019s fast growing loan book, where upfront funding needs, higher delinquencies in Brazil, and reserve decisions all shape how reliable current cash flow figures really are. We will now look at how..."
-      },
-      {
-        "headline": "The Ultimate Growth Stock to Buy and Hold Through 2030",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=b12c41c44c5bae88c0dd83c9b9ce5d3b95f0661e976c7c3e2d48e0248029c9b4",
-        "datetime": 1798045501,
-        "summary": "Revenue was up 45% in the third quarter, but shares are 44% off their highs. Does something have to give?"
-      },
-      {
-        "headline": "The Next Big Stock Market Winner May Not Be Who You Think",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=ac2611501a13191474624f3c52f38f473f8550e26c3cc801150fe06ef2c4095d",
-        "datetime": 1798045450,
-        "summary": "Revenue is surging past 40% a year, yet the stock has shed a quarter of its value and Wall Street keeps trimming earnings estimates. One Latin American giant is spending its margins to build something big, and the payoff has a deadline."
-      },
-      {
-        "headline": "Wall Street Analysts Think MercadoLibre (MELI) Is a Good Investment: Is It?",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=d9d451de12049adcb1fe7d2e7ba1f7868deeb363a28bdfdbc2a0bc32decdc82c",
-        "datetime": 1798032602,
-        "summary": "According to the average brokerage recommendation (ABR), one should invest in MercadoLibre (MELI). It is debatable whether this highly sought-after metric is effective because Wall Street analysts' recommendations tend to be overly optimistic. Would it be worth investing in the stock?"
-      },
-      {
-        "headline": "WMT vs. MELI: Which Retail Stock Offers Better Growth Prospects?",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=d6c758d572fcb8121fd8a24fe61ea2bdfeb3335439eacd34bce46e0a6d6ee2fe",
-        "datetime": 1798030560,
-        "summary": "Walmart's omnichannel strength and MercadoLibre's digital expansion offer distinct growth opportunities. How do earnings trends and valuations shape their prospects?"
       }
     ],
     "OKLO": [
+      {
+        "headline": "Oklo's First Aurora Reactor Targets 2028. Here Are the Regulatory Milestones That Decide Whether It Gets There.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=2f17697bf1b531b984286c65be2b89917b8d11c08d2399e4a5881fdffdb6d7eb",
+        "datetime": 1798065121,
+        "summary": "The next-gen nuclear reactor maker still has a lot to prove."
+      },
+      {
+        "headline": "Bank of America Cut Oklo (OKLO) but Kept Its Buy. Why?",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=c8159b14e52793d9d098fa3729e4f99dcc493484dc782d84b83c2a8215caa80b",
+        "datetime": 1798056944,
+        "summary": "We just published a list of the 10 Next Generation Stocks to Buy According to Hedge Funds and Oklo (NYSE:OKLO) ranked 9th on this list. Next generation stocks are bets on technology that is still early in its commercial life. They are companies building things like artificial intelligence, quantum computers, space systems and the advanced [\u2026]"
+      },
       {
         "headline": "Oklo Sinks 6%, NuScale Down 7% as AI Selloff Hits \u201cThe Longest of the Long Term\u201d",
         "source": "Yahoo",
@@ -288,20 +302,6 @@
         "url": "https://finnhub.io/api/news?id=d4772685245522009b10740c48fcd88a68e20dec70c0a7af08592f7168a89201",
         "datetime": 1797942225,
         "summary": "Key TakeawaysFervo Energy (FRVO:NASDAQ) is up 38% in a week, mostly after the Department of Energy conditionally committed on Dec. 16 to lend it up to $4."
-      },
-      {
-        "headline": "What a Fuel Pact Really Means for OKLO Stock After Shares Fell 72% in 2026",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=95f0e969e96fccd504dfe18f3d9f9133a324fe103338d12ef1f6990020c2b687",
-        "datetime": 1797941458,
-        "summary": "Beaten-down Oklo had expanded a fuel partnership with Lightbridge."
-      },
-      {
-        "headline": "Opinion: 2027 Is \u201cGoing to Be Massive for the US Nuclear Power Industry,\u201d per Shaun Maguire. Cameco Sells the Fuel",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=f07422d3c2ac17056dc4357e21dbc851acc502c99590e8bff8953cd36c6738a6",
-        "datetime": 1797920773,
-        "summary": "Key TakeawaysSequoia partner Shaun Maguire, who sits on Valar Atomics\u2019 board, said 2027 is \u201cgoing to be massive for the US nuclear power industry\u201d after the Energy Department cleared Valar\u2019s Ward 250 reactor for unrestricted operations. Nuclear stocks have gone the other way this year, with NuScale down 79%, Oklo down 70% and Cameco down 26%."
       }
     ]
   }
