@@ -1,51 +1,109 @@
 {
-  "generatedAt": "2026-12-25T19:19:01.784873+00:00",
+  "generatedAt": "2026-12-28T23:22:26.856622+00:00",
   "quotes": {
     "RKLB": {
-      "current": 56.46,
-      "changePct": -1.6291,
-      "change": -0.935,
-      "previousClose": 57.395
+      "current": 54.205,
+      "changePct": -3.96,
+      "change": -2.235,
+      "previousClose": 56.44
     },
     "ASTS": {
-      "current": 27.85,
-      "changePct": -2.486,
-      "change": -0.71,
-      "previousClose": 28.56
+      "current": 26.5,
+      "changePct": -4.779,
+      "change": -1.33,
+      "previousClose": 27.83
     },
     "IREN": {
-      "current": 13.76,
-      "changePct": 8.7747,
-      "change": 1.11,
-      "previousClose": 12.65
+      "current": 13.97,
+      "changePct": 1.6739,
+      "change": 0.23,
+      "previousClose": 13.74
     },
     "CRSP": {
-      "current": 40.23,
-      "changePct": 0.6505,
-      "change": 0.26,
-      "previousClose": 39.97
+      "current": 39.62,
+      "changePct": -1.4673,
+      "change": -0.59,
+      "previousClose": 40.21
     },
     "CAVA": {
-      "current": 54.39,
-      "changePct": -2.875,
-      "change": -1.61,
-      "previousClose": 56
+      "current": 54.41,
+      "changePct": 0.0736,
+      "change": 0.04,
+      "previousClose": 54.37
     },
     "MELI": {
-      "current": 1529.84,
-      "changePct": 0.8225,
-      "change": 12.48,
-      "previousClose": 1517.36
+      "current": 1515.59,
+      "changePct": -0.9289,
+      "change": -14.21,
+      "previousClose": 1529.8
     },
     "OKLO": {
-      "current": 20.73,
-      "changePct": 1.2207,
-      "change": 0.25,
-      "previousClose": 20.48
+      "current": 20.44,
+      "changePct": -1.3514,
+      "change": -0.28,
+      "previousClose": 20.72
     }
   },
   "news": {
     "RKLB": [
+      {
+        "headline": "Rocket Lab Is Down 23% This Year Even After Winning FCC Approval for Its $8 Billion Iridium Deal. Can RKLB Hit $100 by 2029?",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=25cc6db3f89a8cdf1b7e940522500808a875103624ac3f0f0261e0fbf63fe9fd",
+        "datetime": 1798484019,
+        "summary": "Regulators cleared the biggest deal in Rocket Lab's history, yet investors still headed for the exits. A delayed rocket, a cash-hungry build-out, and a split Wall Street now decide whether the stock can climb back to triple digits."
+      },
+      {
+        "headline": "Rocket Lab Is No Longer Just a Rocket Company. This Is How Much of Its Revenue Now Comes From Iridium.",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=5288b510e3808a6ae2fb4858138e26a3476f0307fa430931f0444481b3f5d3dd",
+        "datetime": 1798482002,
+        "summary": "Iridium is now half of Rocket Lab. That's a good thing."
+      },
+      {
+        "headline": "\u2018Starship Will Enable Radical Breakthroughs in Understanding the Universe,\u2019 Says Elon Musk. SpaceX Stock Has Surged 22% in a Month",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=66be16a58bdce8028827adb893905bf8dd447b98cf3fa4701bb69923bf7bb8d0",
+        "datetime": 1798480294,
+        "summary": "Fresh Starship claims from its founder are capping a strong month for SpaceX (NASDAQ:SPCX), which is closing out its first year as a public company. On X on December 28, SpaceX founder Elon Musk wrote, \"Starship will enable radical breakthroughs in understanding the universe. The instruments that we can build on Earth are tiny and [\u2026]"
+      },
+      {
+        "headline": "Musk: \u201cStarship Will Be Absurdly Off-Scale\u201d in Tonnage to Orbit. So Where Does That Leave Rocket Lab?",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=773838b8b70b04a1abed033c9ffb749d9c85290582da286f4028b60cb2dba1c7",
+        "datetime": 1798473961,
+        "summary": "Key TakeawaysSpaceX recovered a whole Starship, booster and ship, for the first time on Dec. 22, and Elon Musk says Starship \u201cwill be absurdly off-scale\u201d next to Falcon\u2019s record tonnage."
+      },
+      {
+        "headline": "Rocket Lab Enters 2027 With a Big Advantage",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=dd8717d274dd053f846cad49590f373afc63b7857aca19e2ee67ee2f80f615b5",
+        "datetime": 1798473239,
+        "summary": "Rocket Lab's next-generation rocket is already commanding premium prices."
+      }
+    ],
+    "ASTS": [
+      {
+        "headline": "If You'd Invested $10,000 in Each of These 5 Space Stocks at the Start of 2026, Here's How Much You'd Have Today",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=79aabba56ba4017dea67a31b956ecb6695a998cc024a715363439606f3968f50",
+        "datetime": 1798405501,
+        "summary": "Most space stocks crashed after the Space Exploration Technologies IPO -- but Wall Street still loves space stocks in 2027."
+      },
+      {
+        "headline": "AST SpaceMobile: This Is Not A Golden Buying Opportunity",
+        "source": "SeekingAlpha",
+        "url": "https://finnhub.io/api/news?id=3a419302f4e05b92e9bd65943cccf63565c4dc6965bbac65eabb090cd5e4cb95",
+        "datetime": 1798371000,
+        "summary": ""
+      },
+      {
+        "headline": "Benzinga Bulls and Bears: Anthropic, Intel, KB Home",
+        "source": "Benzinga",
+        "url": "https://finnhub.io/api/news?id=ebaf78842ec6e1117744f105638bb08d573d688f0c8e57fe03b473c8d6fe6468",
+        "datetime": 1798275606,
+        "summary": "Benzinga examined the prospects for many investors\u2019 favorite stocks over the last week \u2014 here\u2019s a look at some of our top stories."
+      },
       {
         "headline": "Rocket Lab Closed Early and Still Bleeds\u2014Why I Can\u2019t Stop Buying a SpaceX Rival at Fire-Sale Prices",
         "source": "Yahoo",
@@ -54,109 +112,58 @@
         "summary": "Rocket Lab just closed a blockbuster acquisition, posted record backlog, and still watched its stock sink. One investor sees a market mispricing a SpaceX-style rival, and he keeps buying despite losses, dilution, and a delayed rocket."
       },
       {
-        "headline": "Cathie Wood Bought Archer Aviation Four Sessions in a Row. Here\u2019s What It Means for a 65-Year-Old With $100,000 in ACHR",
+        "headline": "AST SpaceMobile Is Up 18% in a Month. Is AT&T, T-Mobile and Verizon\u2019s Satellite Pick Really That Good?",
         "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=0aeb6a04b13078ee0fb9b28f40692ffe219ab1ccc7d75069fee8ce543d73352e",
-        "datetime": 1798214832,
-        "summary": "ARK keeps piling into a stock that has lost more than half its value, and a retiree holding the same shares faces a very different set of risks. Why the same chart can demand opposite moves from two investors."
-      },
-      {
-        "headline": "Rocket Lab vs. SpaceX: $3.57B Order Book vs. Launch Monopoly\u2014Which Orbit Bet Punishes Late Money?",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=0862b4e5eb0bc1289b5da304bf924c3519c18f148295093e47060e954b5131e0",
-        "datetime": 1798205924,
-        "summary": "One company is rationing rockets and raising prices while a single fuel tank test decides its next year. The other already turns a profit and spends like a hyperscaler. Which one leaves a late buyer more exposed?"
-      },
-      {
-        "headline": "Own Rocket Lab? It Doesn't Trade Like Lockheed",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=02ca5277b3ea43051062a2fe17f712525a30677b55d73338be22477ee926a79a",
-        "datetime": 1798131906,
-        "summary": "So far, Rocket Lab stock has not gained from SpaceX coming to market. Since SpaceX's first close on June 12, Rocket Lab has lost about 44% while SpaceX has slipped about 4%. Rocket Lab doesn't trade as a shadow of SpaceX either. It moves with two other small space companies, Planet Labs and Redwire, so if you own Rocket Lab, you hold a bet on that whole group. That showed again on Tuesday, December 22, when Rocket Lab fell 8% and its two small space peers fell almost as far."
-      },
-      {
-        "headline": "What Would A Short Seller Say About Rocket Lab?",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=bf457ba4d91d9c5cf68f62efc5939ac9459526857207ab22dce4dbedb14d09bc",
-        "datetime": 1798125927,
-        "summary": "If you own Rocket Lab, the past three months have given you reason to worry. The stock lost about 22% while the S&P 500 slipped 4%, even after a rebound of about 16% over the past month."
-      }
-    ],
-    "ASTS": [
-      {
-        "headline": "Starlink\u2019s Next-Gen Phone Satellites Promise \u201c100x the Data Density.\u201d That\u2019s a Big Problem for AST SpaceMobile",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=6f2023f846d2db415050f7fc35f29fc1fbb25eeadb83bf8e78dc83d30a4108f2",
-        "datetime": 1798144587,
-        "summary": "Key TakeawaysSpaceX signed SoftBank for its next-gen Starlink V2 phone network, which Starlink says brings 100x the data density of V1, with native calls and streaming. That puts Starlink in AST SpaceMobile\u2019s business, days after a venture of AT&T, Verizon and T-Mobile agreed in principle to make AST its first satellite partner."
-      },
-      {
-        "headline": "Starlink Mobile V2 Promises SoftBank Users \u201cNative Calls, High-Speed Apps, Streaming.\u201d Will Verizon and AT&T Have to Sign Up Too?",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=eaa92f31d86316301a23dc272186d8c1e6e51a780647c63087b3e5d179bcd967",
-        "datetime": 1798131114,
-        "summary": "Key TakeawaysSoftBank Corp. signed a contract on Dec."
-      },
-      {
-        "headline": "Rocket Lab Is Down 26% in a Year. What Will It Take to Get RKLB Stock Back to $75?",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=21b3f8df94c71e718ff232230faff0574fc119547a3fc39b242aeed2231cc0df",
-        "datetime": 1798114655,
-        "summary": "Key TakeawaysRocket Lab is down 26% in a year. Over that time it sold stock to buy Iridium, delayed Neutron to 2027 and fell with AST SpaceMobile in November\u2019s space selloffs."
-      },
-      {
-        "headline": "What Is Going On With AST SpaceMobile Stock Now?",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=2542b747edffb513eb4ecc5cac035c9cc9a25a6010b1234cdc346aa86a645f4f",
-        "datetime": 1798110022,
-        "summary": "If you have been rethinking AST SpaceMobile stock after its long slide, the hard part is that most of what you would pay for has not happened yet. AST SpaceMobile is building a network of satellites that connects directly to ordinary phones, and on December 21 a joint venture of the three major U.S. wireless carriers reached a preliminary agreement to make it its first satellite partner. So how much of that future is already in the price."
-      },
-      {
-        "headline": "AST SpaceMobile: The Deal I Was Waiting For",
-        "source": "SeekingAlpha",
-        "url": "https://finnhub.io/api/news?id=c25b7d74bbc3df35445d042e9fdf401f5391f5c324ba079f8b8d1b614dafb4eb",
-        "datetime": 1798109314,
-        "summary": "The bull case for AST SpaceMobile: spectrum pooling could cut costs; 50 million subscribers at $2 monthly could yield $1.2 billion annually."
+        "url": "https://finnhub.io/api/news?id=45c72da2c7fda731845bd7a5b3f505e3e38c64a7751a43fb09e41ad3dd016da3",
+        "datetime": 1798212997,
+        "summary": "Key TakeawaysAST SpaceMobile is up 18% in the past month. Over that stretch, a joint venture of AT&T, T-Mobile and Verizon agreed in principle to make it the venture\u2019s first satellite partner."
       }
     ],
     "IREN": [
       {
-        "headline": "Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=56d30992772ecd76548598efd4ea3032835f1ab22df842d60a8695bb3de2e243",
-        "datetime": 1798198897,
-        "summary": "IREN Ltd. (NASDAQ:IREN) is one of the 10 Stocks Investors Are Buying in this Santa Claus Rally. IREN Ltd. climbed by 8.62 percent on Thursday to finish at $13.74 apiece, amid a Santa Claus rally in both the equities and the cryptocurrency markets, further supported by renewed AI optimism. Santa Claus rally is a term [\u2026]"
+        "headline": "IREN: A Top AI Turnaround Bet For 2027",
+        "source": "SeekingAlpha",
+        "url": "https://finnhub.io/api/news?id=38857b61a3b18b5d521195647111649824e458df24098c3823ce15746f894de3",
+        "datetime": 1798454482,
+        "summary": "The bull case for IREN: Microsoft and Meta contracts could accelerate 2027 AI cloud growth, though its $6.0 billion buildout risks execution."
       },
       {
-        "headline": "IREN Is Surging 9% Today but Remains Down 64% This Year. What Will It Take to Get IREN Stock Back to $20?",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=d58a2b9c2b1cfdb43ee75db16303c5744469ace5099a1a2dc7a3142bbc134106",
-        "datetime": 1798134809,
-        "summary": "A holiday bounce can't hide a brutal year for IREN shareholders. Between a $4 billion revenue target, a slipping supplier timeline, and billions in unfunded spending, the road back to $20 hinges on a few make-or-break milestones."
+        "headline": "Tech Sector Outlook: 2026 Was Merely A Warning",
+        "source": "SeekingAlpha",
+        "url": "https://finnhub.io/api/news?id=0e8037df2fa0cefb7d9a59b01828445501d9f65051fa03207182206cab06dfa6",
+        "datetime": 1798454328,
+        "summary": "2027 investing outlook stresses valuation discipline; neocloud operating cash flow covered less than 30% of capex, while debt funded much of the rest."
       },
       {
-        "headline": "Jefferies Cut Its TeraWulf Target to $12 From $14. It Still Sees Upside",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=b75f1abc4a9fed68c84bbe0f1eb10766460deb4fa12c7f59f9c08fef94dadda3",
-        "datetime": 1798132651,
-        "summary": "Key TakeawaysJefferies cut its TeraWulf price target to $12 from $14 on Dec. 24 and kept its Buy rating, with the stock down 64% from its June closing high."
-      },
-      {
-        "headline": "Vetr Upgrades Hewlett Packard To 4.5 Stars",
+        "headline": "Bilibili, Strive, Anthropic And Other Big Stocks Moving Lower In Monday\u2019s Pre-Market Session",
         "source": "Benzinga",
-        "url": "https://finnhub.io/api/news?id=77d1279b9e7f7199b27ec4a35db84adcd10dd37ea7c20b61a78890a3b4851456",
-        "datetime": 1798117925,
-        "summary": ""
+        "url": "https://finnhub.io/api/news?id=c6582d5b0d98b75a0b90937cff9716d9a7f350a80aa28c95f74b1f4957e1bd32",
+        "datetime": 1798448525,
+        "summary": "U.S. stock futures fell, led by Bilibili and Chinese AI stocks, as chip export controls fueled trade concerns; many tech and crypto stocks declined"
       },
       {
-        "headline": "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today",
+        "headline": "Why Is IREN Stock Falling on Monday?",
         "source": "Benzinga",
-        "url": "https://finnhub.io/api/news?id=b46c8ff986b2c8141161391b7ea65e71778e5b4328037f7357f2bd9240d7e319",
-        "datetime": 1798117713,
-        "summary": "The S&amp;P 500 posts its best seven-session run since April 2025 as the Santa rally window opens, while bitcoin nears $50,000 and the 10-year holds above 5%."
+        "url": "https://finnhub.io/api/news?id=dec2f14e3822355fcc6cde76bb64d581e4e6db512a729f1d868fa642c4aec7c7",
+        "datetime": 1798446455,
+        "summary": "IREN Ltd. (NASDAQ: IREN) stock faces profit-taking on Monday, Dec. 28, 2026, as Bitcoin slides and traders weigh funding and timeline updates."
+      },
+      {
+        "headline": "Top 3 Tech Stocks Which Could Blast Off This month",
+        "source": "Benzinga",
+        "url": "https://finnhub.io/api/news?id=f894880f5de6915bfca06372b84b74cf8d6a5f588c384bdbd7fb564b5e4ea950",
+        "datetime": 1798441804,
+        "summary": "Oversold tech stocks Dolby, C3.ai and IREN have RSIs below 30, highlighting potential opportunities after sharp recent declines."
       }
     ],
     "CRSP": [
+      {
+        "headline": "Prediction: This Healthcare Stock Could Double Your Money by the End of 2027",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=fc7299f0cdb1a5762de5b5cb676ea505303b5283dabfb3375137af1df4542136",
+        "datetime": 1798449301,
+        "summary": "This biotech has key catalysts on the horizon."
+      },
       {
         "headline": "TSM Gets A $9M ARK Vote Of Confidence As Cathie Wood Trims Shopify And Anthropic",
         "source": "Yahoo",
@@ -184,16 +191,16 @@
         "url": "https://finnhub.io/api/news?id=aec674be6388f27aba64defbfab81d4e6adfa79ee8870ff9ca9fbef7d3d14e85",
         "datetime": 1797862587,
         "summary": "Ark Invest trims major tech holdings while expanding its biotech exposure."
-      },
-      {
-        "headline": "CRISPR Therapeutics AG (CRSP) Presents at American Society of Hematology (ASH) Conference Coverage - Slideshow",
-        "source": "SeekingAlpha",
-        "url": "https://finnhub.io/api/news?id=fdbd8d7ee4880c71a839e8b293b0dc7610da98800c6e830e0f819be8542c942e",
-        "datetime": 1797616909,
-        "summary": "2026-12-18. The following slide deck was published by CRISPR Therapeutics AG in conjunction with this event."
       }
     ],
     "CAVA": [
+      {
+        "headline": "If I Were in My 20s, I'd Build a Portfolio Around These 3 Growth Stocks",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=c16a1e985a1c8282d7bf16c5111ec6a8a3fc6cd03270f46a8148cba876e2b733",
+        "datetime": 1798255202,
+        "summary": "If you have decades of investing ahead of you, you can afford to take on a bit more risk."
+      },
       {
         "headline": "Chipotle Bought Back $2.1 Billion of Stock in 2026. Now It Wants $1.3 Billion More",
         "source": "Yahoo",
@@ -221,16 +228,16 @@
         "url": "https://finnhub.io/api/news?id=d4a9c3922091f257d1bd33f05382171fd3c7fd6b2e33f1739624d603ee9a3632",
         "datetime": 1797849901,
         "summary": "CAVA's rapid restaurant expansion is driving impressive growth, while Chipotle's established scale and stronger profitability present a different opportunity for investors."
-      },
-      {
-        "headline": "3 U.S. Service Stocks Where Labor Costs Could Reshape Margins",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=9c82c234e8cc3adad62f226b86a369bc9ac599f50faef91a73cd147e164f81c9",
-        "datetime": 1797750918,
-        "summary": "A shrinking U.S. workforce is quietly rewiring how service businesses grow, price and protect profit, even when payroll headlines look soft. That shift creates an opening for investors who pay more attention to productivity, pricing power and labor intensity than to the monthly jobs print. This article walks through three stocks from a labor-intensive services screener that appear especially exposed to these forces, and why that matters for your portfolio decisions. The three stocks covered..."
       }
     ],
     "MELI": [
+      {
+        "headline": "MercadoLibre (MELI) Stock Still Looks Below Fair Value As Shares Fell 24%",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=91e6c7a98abf1c116bf0885679fa0ca2c2a55492858bccb4fec7bed382cb740b",
+        "datetime": 1798481142,
+        "summary": "MercadoLibre has seen a sharp swing in sentiment over the past year, with the share price under pressure even as investors focus on the strength and durability of its cash flows. That disconnect between the recent share-price path and the underlying cash generation now puts the valuation squarely in the spotlight. Over the past 12 months the stock has fallen 24.1%, which raises a blunt question about whether the current share price still lines up with what MercadoLibre can realistically earn..."
+      },
       {
         "headline": "MercadoLibre Is Down 22.5% in 2026. Brazil\u2019s New 5% Digital Tax Lands in April",
         "source": "Yahoo",
@@ -258,50 +265,43 @@
         "url": "https://finnhub.io/api/news?id=c624a15229eb8ec5ace35fc9e1912d9cca02ea90cef6c37d9c3d29c3cf99dcce",
         "datetime": 1798115844,
         "summary": "The global retail industry is experiencing significant transformation as digital technologies and omnichannel strategies shape new consumer trends. E-commerce is becoming an integral part of the shopping experience, with mobile phones, online payments, and personalized services changing the way consumers discover and purchase products. Retailers are responding by investing in AI, data analytics, and flexible distribution models to meet evolving consumer expectations for convenience, speed,..."
-      },
-      {
-        "headline": "GameStop vs. MercadoLibre: Which Stock Is a Better Buy for 2027?",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=552d2dab8520848327e35304023ac90b8a3774b715ca5f78d66fa9a60a55cdb1",
-        "datetime": 1798060802,
-        "summary": "GameStop's net margin was about 24% on $3.5 billion in revenue, while MercadoLibre's revenue grew about 47% to $38.5 billion."
       }
     ],
     "OKLO": [
+      {
+        "headline": "What Oklo (OKLO)'s Isotope Supply Plan Means For Shareholders",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=e30ea33a7982ef9f15629cbccce511a40779a7edbbc4aa07a00b79d16b759000",
+        "datetime": 1798351627,
+        "summary": "Oklo expanded its agreement with Lightbridge Corporation through 2029 to study nuclear fuel supply, recycling, and isotope production, while also advancing plans for a new Indiana facility aimed at building a domestic medical isotope supply chain using a small reactor. The combination of fuel recycling studies, potential co located fuel manufacturing in Idaho, and an Indiana isotope plant points to Oklo testing multiple adjacent revenue lines around its reactor and fuel technology rather..."
+      },
+      {
+        "headline": "Looking back 2026: Business",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=68197701c9d5b85bd29e5ee1d212e69d7dea8247d52b59034adbd24d89022311",
+        "datetime": 1798261140,
+        "summary": "New investments just kept coming to Boone County this year. Lebanon's LEAP district may get a nuclear medicine company and Whitestown has one under development. Eli Lilly and Co. announced another $4 billion investment in its Lebanon sites. And businesses in the Lebanon Business Park continued to grow, including NewCold, which announced a second expansion valued at $500 million. Nuclear ..."
+      },
+      {
+        "headline": "The 1 Nuclear Energy Stock I'd Add to a Long-Term Portfolio Right Now",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=0c4fbace2abcd16cf19bcbf4a7c8dca3f21003bc47bbd1f5dc3e5949114f966b",
+        "datetime": 1798215602,
+        "summary": "Constellation offers an attractive combination of growth and value."
+      },
+      {
+        "headline": "NuScale Just Gained 13% in a Week and Still Trades Below Its Cash. Take Profits, or Buy More?",
+        "source": "Yahoo",
+        "url": "https://finnhub.io/api/news?id=dc15cda766aea14f966378123a0023bb1b9ff294ca5632cfcca64310fdc6a566",
+        "datetime": 1798197060,
+        "summary": "Key TakeawaysNuScale Power stock is up 13% in the past week, nearly all of it from a Dec. 18 rally in small-reactor stocks that also lifted Oklo."
+      },
       {
         "headline": "Is Oklo Stock Your Ticket to Becoming a Millionaire?",
         "source": "Yahoo",
         "url": "https://finnhub.io/api/news?id=7a6152aba347e6cac690a6aa3cbf67ab4a5a3b58abb96f1585eb70f7f609762f",
         "datetime": 1798168802,
         "summary": "There's more to Oklo's vision for nuclear power than meets the eye."
-      },
-      {
-        "headline": "Oklo Is Up 10% in a Week While Vistra Is Up 14%: Which Is the Better Buy?",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=c35068a980d38bb242e215860df24454d3d33b399006bb07a483115f19363451",
-        "datetime": 1798133774,
-        "summary": "Key TakeawaysOklo stock rose 10% in the past week and Vistra gained 14%, as nuclear stocks including Constellation Energy beat the market. Oklo\u2019s own catalyst, an expanded fuel agreement with Lightbridge, is nonbinding and adds no revenue."
-      },
-      {
-        "headline": "Oklo's First Aurora Reactor Targets 2028. Here Are the Regulatory Milestones That Decide Whether It Gets There.",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=2f17697bf1b531b984286c65be2b89917b8d11c08d2399e4a5881fdffdb6d7eb",
-        "datetime": 1798065121,
-        "summary": "The next-gen nuclear reactor maker still has a lot to prove."
-      },
-      {
-        "headline": "Bank of America Cut Oklo (OKLO) but Kept Its Buy. Why?",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=c8159b14e52793d9d098fa3729e4f99dcc493484dc782d84b83c2a8215caa80b",
-        "datetime": 1798056944,
-        "summary": "We just published a list of the 10 Next Generation Stocks to Buy According to Hedge Funds and Oklo (NYSE:OKLO) ranked 9th on this list. Next generation stocks are bets on technology that is still early in its commercial life. They are companies building things like artificial intelligence, quantum computers, space systems and the advanced [\u2026]"
-      },
-      {
-        "headline": "Oklo Sinks 6%, NuScale Down 7% as AI Selloff Hits \u201cThe Longest of the Long Term\u201d",
-        "source": "Yahoo",
-        "url": "https://finnhub.io/api/news?id=f5eaaad7f256cfa736d7495a099a7b6eb96bb215a1d8ce81c982cf3d811ff3d1",
-        "datetime": 1797961677,
-        "summary": "Key TakeawaysOklo fell 6% today with no news of its own as AI-infrastructure stocks sold off, and NuScale Power fell with it. Oklo has almost no revenue, so its stock moves with views on how long the AI power build-out will last."
       }
     ]
   }
